@@ -118,9 +118,9 @@ const port = 3000;
 const cluster = require("cluster");
 const totalCPUs = require("os").cpus().length;
  
-if (cluster.isMaster) {
+if (cluster.isPrimary) {
  console.log(`Number of CPUs is ${totalCPUs}`);
- console.log(`Master ${process.pid} is running`);
+ console.log(`Primary ${process.pid} is running`);
  
  // Fork workers.
  for (let i = 0; i < totalCPUs; i++) {
@@ -162,7 +162,7 @@ Esta aplicación hace lo mismo que antes pero esta vez estamos generando varios 
 
 Creamos tantos procesos secundarios como núcleos de CPU hay en la máquina en la que se ejecuta la aplicación. Se recomienda no crear más *workers* que núcleos lógicos en la computadora, ya que esto puede causar una sobrecarga en términos de costos de programación. Esto sucede porque el sistema tendrá que programar todos los procesos creados para que se vayan ejecutando por turnos en los núcleos.
 
-Los *workers* son creados y administrados por el proceso maestro. Cuando la aplicación se ejecuta por primera vez, verificamos si es un proceso maestro con `isMaster`. Esto está determinado por la variable `process.env.NODE_UNIQUE_ID`. Si `process.env.NODE_UNIQUE_ID` tiene valor *undefined*, entonces `isMaster` será *true*.
+Los *workers* son creados y administrados por el proceso principal. Cuando la aplicación se ejecuta por primera vez, verificamos si es el proceso principal con `isPrimary` (en ejemplos antiguos verás `isMaster`, el nombre que tenía antes de Node 16). Esto está determinado por la variable `process.env.NODE_UNIQUE_ID`. Si `process.env.NODE_UNIQUE_ID` tiene valor *undefined*, entonces `isPrimary` será *true*.
 
 Si el proceso es un maestro, llamamos a `cluster.fork()` para generar varios procesos. Registramos los ID de proceso maestro y *worker*. Cuando un proceso secundario muere, generamos uno nuevo para seguir utilizando los núcleos de CPU disponibles.
 
@@ -275,7 +275,7 @@ En el Terminal, obtendremos una tabla que muestra algunos detalles de los proces
 Podemos detener la aplicación con el siguiente comando:
 
 ```sh
-pm2 stop app.js
+pm2 stop nombre_aplicacion_sin_cluster.js
 ```
 
 La aplicación se desconectará y la salida por terminal mostrará todos los procesos con un estado `stopped`.
@@ -283,11 +283,15 @@ La aplicación se desconectará y la salida por terminal mostrará todos los pro
 ![](P3_5/pm2_2.png)
 
 
-En vez de tener pasar siempre las configuraciones cuando ejecuta la aplicación con `pm2 start app.js -i 0`, podríamos facilitarnos la tarea y guardarlas en un archivo de configuración separado, llamado [Ecosystem](https://pm2.keymetrics.io/docs/usage/application-declaration/). 
+En vez de tener que pasar siempre las configuraciones cuando ejecutas la aplicación con `pm2 start nombre_aplicacion_sin_cluster.js -i 0`, podríamos facilitarnos la tarea y guardarlas en un archivo de configuración separado, llamado [Ecosystem](https://pm2.keymetrics.io/docs/usage/application-declaration/). 
 
 Este archivo también nos permite establecer configuraciones específicas para diferentes aplicaciones.
 
 Crearemos el archivo *Ecosystem* con el siguiente comando:
+
+```bash
+pm2 ecosystem
+```
 
 ![](P3_5/ecosystem.png)
 
