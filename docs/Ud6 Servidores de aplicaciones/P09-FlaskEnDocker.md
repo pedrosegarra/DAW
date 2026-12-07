@@ -120,31 +120,33 @@ Nuestra aplicación tiene una serie de dependencias (librerías de terceros) que
 ```
 Flask
 Redis
+gunicorn
 ```
 
 Y por último definimos nuestro _Dockerfile_:
 
 ```dockerfile
-# Partimos de una base oficial de python
-FROM python:2.7-slim
+# Partimos de una base oficial de Python 3
+FROM python:3.12-slim
 
 # El directorio de trabajo es desde donde se ejecuta el contenedor al iniciarse
 WORKDIR /app
 
-# Copiamos todos los archivos del build context al directorio /app del contenedor
-COPY . /app
+# Primero copiamos solo las dependencias: si no cambian, Docker reutiliza esta capa
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
 
-# Ejecutamos pip para instalar las dependencias en el contenedor
-RUN pip install --trusted-host pypi.python.org -r requirements.txt
+# Después copiamos el resto del código
+COPY . .
 
 # Indicamos que este contenedor se comunica por el puerto 80/tcp
 EXPOSE 80
 
 # Declaramos una variable de entorno
-ENV NAME World
+ENV NAME=World
 
-# Ejecuta nuestra aplicación cuando se inicia el contenedor
-CMD ["python", "app.py"]
+# Gunicorn es el servidor de aplicaciones, como en la práctica 8
+CMD ["gunicorn", "--workers", "2", "--bind", "0.0.0.0:80", "app:app"]
 ```
 
 Para conocer todas las directivas visita la [documentación oficial de Dockerfile](https://docs.docker.com/engine/reference/builder/).
