@@ -182,6 +182,10 @@ Vamos a ello.
 
 13. Corramos ahora nuestra aplicación a modo de comprobación con el servidor web integrado de Flask. Si especificamos la dirección `0.0.0.0` lo que le estamos diciendo al servidor es que escuche en todas sus interfaces, si las tuviera:
 
+    ```bash
+    flask run --host 0.0.0.0
+    ```
+
     ![](P3_7/flask-server.png)
 
 
