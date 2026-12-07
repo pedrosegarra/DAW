@@ -187,11 +187,11 @@ Lo que arranca la aplicación Flask:
 
 ```console
 $ docker run --rm -p 4000:80 friendlyhello
-    [...] [1] [INFO] Starting gunicorn 23.0.0
-    [...] [1] [INFO] Listening at: http://0.0.0.0:80 (1)
-    [...] [1] [INFO] Using worker: sync
-    [...] [7] [INFO] Booting worker with pid: 7
-    [...] [8] [INFO] Booting worker with pid: 8
+[...] [1] [INFO] Starting gunicorn 23.0.0
+[...] [1] [INFO] Listening at: http://0.0.0.0:80 (1)
+[...] [1] [INFO] Using worker: sync
+[...] [7] [INFO] Booting worker with pid: 7
+[...] [8] [INFO] Booting worker with pid: 8
 ```
 
 Comprobamos en el puerto 4000 si efectivamente está iniciada o no: [http://localhost:4000](http://localhost:4000).
@@ -247,10 +247,10 @@ docker compose stop
 docker compose down
 ```
 
-Y en este caso se nos crea un directorio data sobre el que no tenemos permisos y deberemos borrar para el siguiente apartado:
+Los mensajes del contador están en el volumen `datos`, que `down` no borra: si vuelves a arrancar, el contador sigue donde lo dejaste. Si quieres empezar de cero, bórralo también con `down -v`:
 
 ```
-sudo rm -R -f ~/Sites/friendlyhello/data
+docker compose down -v
 ```
 
 
