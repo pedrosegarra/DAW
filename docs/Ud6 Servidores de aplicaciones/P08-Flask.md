@@ -74,7 +74,7 @@ Automáticamente crea y maneja un entorno virtual para tus proyectos, también p
 
 Vamos a empezar creando un EC2 Debian para esta práctica. 
 
-* Llámale P3.7Flask
+* Llámale PFlask
 * Ponle un procesador t2.medium, con 2 vCPU
 * Crea un grupo de seguridad con acceso a puertos SSH, HTTP, HTTPS y TCP 5000. Llámale igual que al EC2.
 * Conéctate al servidor

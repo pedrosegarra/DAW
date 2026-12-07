@@ -242,7 +242,7 @@ Nos hará algunas preguntas para el despliegue:
 
 + Indicamos que queremos crear y configurar un nuevo site
 + El Team lo dejamos por defecto
-+ Le indicamos el nombre que queremos emplear para la web (`tunombre-practica3-6`) **sustituye `tunombre` por tu nombre de pila**, y 
++ Le indicamos el nombre que queremos emplear para la web (`tunombre-netlify`) **sustituye `tunombre` por tu nombre de pila**, y 
 + el directorio a utilizar para el deploy. Usaremos el directorio `./build` que vimos antes que contiene el `index.html`. Si usamos otro framework buscaremos ese fichero y pondremos aquí la ruta completa que lo contiene.
 
 Y si nos indica que todo ha ido bien e incluso podemos ver el "borrador" (Website Draft URL) de la web que nos aporta. Copia esa URL, pégala en el navegador de tu ordenador local y comprueba que la aplicación se ha desplegado correctamente. En este caso ya es una IP pública. No necesitas modificarla.
@@ -256,7 +256,7 @@ netlify deploy --prod
 
 Haz la prueba. Usa netlify deploy --prod.
 
-Ya puedes acceder a tu aplicación en `https://tunombre-practica3-6.netlify.app/`.
+Ya puedes acceder a tu aplicación en `https://tunombre-netlify.netlify.app/`.
 
 
 Ve a la página web de Netlify y busca tu aplicación. Comprueba las opciones que tienes y qué puedes modificar desde allí.
@@ -290,17 +290,17 @@ wget https://github.com/StackAbuse/color-shades-generator/archive/refs/heads/mai
 Creamos una carpeta nueva y descomprimimos dentro el zip:
 
 ```sh
-mkdir practica3_6
+mkdir netlify-practica
 
-unzip main.zip -d practica3_6/
+unzip main.zip -d netlify-practica/
 ```
 
 Entramos en la carpeta donde está el código:
 
 ```
-cd practica3_6/color-shades-generator-main/
+cd netlify-practica/color-shades-generator-main/
 ```
-Ahora debemos crear un repositorio <u>**completamente vacío**</u> en Github que se llame `practicaTresSeis`:
+Ahora debemos crear un repositorio <u>**completamente vacío**</u> en Github que se llame `netlifyPractica`:
 
 ![](P3_6/github_new.png)
 
@@ -317,7 +317,7 @@ $ git branch -M main
 Y ahora sólo queda referenciar nuestra carpeta al repositorio recién creado en Github y hacer un `push` para subir todo el contenido del commit a él:
 
 ```
-$ git remote add origin https://github.com/username/practicaTresSeis.git
+$ git remote add origin https://github.com/username/netlifyPractica.git
 $ git push -u origin main
 ```
 Te pedirá un usuario y contraseña. El usuario es el tuyo de GitHub, pero la contraseña no. Deberás crear un "token personal". Para ello:
@@ -356,7 +356,7 @@ Y desplegamos la aplicación:
 Netlify se encargará de hacer el `build` de forma automática tal y como hemos visto en la imagen de arriba, con el comando `npm run build`, publicando el contenido del directorio `build`.
 
 !!!warning "Atención"
-    Tras el deploy, en "Site settings" podeís y debéis cambiar el nombre de la aplicación por nombre-practica3-4, donde *nombre* es vuestro nombre.
+    Tras el deploy, en "Site settings" podeís y debéis cambiar el nombre de la aplicación por nombre-netlify, donde *nombre* es vuestro nombre.
 
 Lo que hemos conseguido de esta forma es que, cualquier cambio que hagamos en el proyecto y del que hagamos `commit` y `push` en Github, automáticamente genere un nuevo despliegue en Netlify. Es el principio de lo que más adelante veremos como *despliegue continuo*.
 
