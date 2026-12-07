@@ -1,12 +1,12 @@
 ---
-title: '5. CI/CD (Continous Integration/Continous Deployment-Delivery).'
+title: '8.0 - Introducción a la CI/CD'
 ---
 
-# **CI/CD (Continous Integration/Continous Deployment-Delivery)**
+# **Introducción a la CI/CD**
 
 ## Introducción
 
-Aunque este apartado será objeto de un tema específico más adelante, no podemos dejar un tema dedicado al tema de despliegues de aplicaciones web sin mencionarlo.
+En la unidad anterior has desplegado aplicaciones a mano: copiando ficheros, construyendo imágenes y recreando contenedores. En esta unidad vas a automatizar ese proceso. Antes de empezar, conviene tener claro qué significan las siglas CI/CD.
 
 La CI/CD es un método para distribuir las aplicaciones a los clientes con frecuencia mediante el uso de la automatización en las etapas del desarrollo de aplicaciones. Los principales conceptos que se le atribuyen son la integración, la distribución y la implementación continuas. Se trata de una solución para los problemas que puede generar la integración del código nuevo para los equipos de desarrollo y de operaciones (también conocida como "el infierno de la integración").
 
@@ -56,11 +56,7 @@ En la práctica, los cambios que implementan los desarrolladores en la aplicaci�
 
 ## Conclusión
 
-Se ha explicado en este tema cuáles son las características, usos y diferencias entre los servidores web y los servidores de aplicaciones.
-
-También hemos explicado detalladamente en qué consiste un proceso de despliegue clásico de una aplicación web, cuáles son sus fases y características. Para reforzar este proceso, hemos listado una serie de buenas prácticas a la hora de llevarlo a cabo.
-
-Por último, hemos presentado las nuevas tendencias en el mundo del despliegue, como son las técnicas de CI/CD, que abordaremos de forma más profunda en el Tema 7.
+La integración continua comprueba cada cambio en cuanto llega al repositorio. La distribución continua deja siempre lista una versión que se puede desplegar, y la implementación continua la pone en producción sin pasos manuales. En el resto de la unidad vas a montar tu propio canal de CI/CD.
 
 ## Referencias
 
