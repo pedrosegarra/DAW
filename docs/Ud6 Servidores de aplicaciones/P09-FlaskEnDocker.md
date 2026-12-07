@@ -256,76 +256,97 @@ docker compose down -v
 
 ### Balanceo de carga
 
-Vamos a modificar nuestro _docker-compose.yaml_:
+Ahora vamos a poner varios contenedores de la aplicación detrás de un balanceador de carga. Usaremos **Nginx**, igual que en la guía: el servidor web va delante y reparte las peticiones entre los servidores de aplicaciones que tiene detrás.
+
+Crea en la misma carpeta el fichero _nginx.conf_:
+
+```nginx
+server {
+    listen 80;
+
+    resolver 127.0.0.11 valid=5s;
+    set $backend web:80;
+
+    location / {
+        proxy_pass http://$backend;
+    }
+}
+```
+
+`web` es el nombre del servicio de la aplicación. Cuando hay varias réplicas, el DNS interno de Docker (`127.0.0.11`) devuelve la IP de todas, y Nginx va repartiendo las peticiones entre ellas. Gracias a la variable `$backend`, vuelve a preguntar cada 5 segundos, así que se entera si el número de réplicas cambia.
+
+Y modifica el _compose.yaml_:
 
 ```yaml
-version: "3"
 services:
     web:
         build: .
     redis:
         image: redis
         volumes:
-            - "./data:/data"
+            - "datos:/data"
         command: redis-server --appendonly yes
     lb:
-        image: dockercloud/haproxy
+        image: nginx:1.27-alpine
         ports:
-            - 4000:80
-        links:
-            - web
+            - "4000:80"
         volumes:
-            - /var/run/docker.sock:/var/run/docker.sock 
+            - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+        depends_on:
+            - web
+volumes:
+    datos:
 ```
 
-En este caso, el servicio web no va a tener acceso al exterior (hemos eliminado el parámetro `ports`). En su lugar hemos añadido un balanceador de carga (el servicio  `lb`).
+En este caso, el servicio `web` no va a tener acceso al exterior (hemos eliminado el parámetro `ports`). En su lugar hemos añadido un balanceador de carga, el servicio `lb`, que es el único que publica un puerto.
 
-Vamos a arrancar esta nueva aplicación, pero esta vez añadiendo varios servicios web:
-
-    docker-compose up -d --scale web=5
-
-Esperamos a que terminen de iniciar los servicios:
+Vamos a arrancar esta nueva aplicación, pero esta vez con cinco contenedores del servicio `web`:
 
 ```console
-$ docker-compose up -d --scale web=5
-Creating network "friendlyhello_default" with the default driver
-Creating friendlyhello_redis_1 ... done
-Creating friendlyhello_web_1   ... done
-Creating friendlyhello_web_2   ... done
-Creating friendlyhello_web_3   ... done
-Creating friendlyhello_web_4   ... done
-Creating friendlyhello_web_5   ... done
-Creating friendlyhello_lb_1    ... done
+$ docker compose up -d --build --scale web=5
+[+] Running 9/9
+ ✔ Network friendlyhello_default    Created
+ ✔ Volume "friendlyhello_datos"     Created
+ ✔ Container friendlyhello-redis-1  Started
+ ✔ Container friendlyhello-web-1    Started
+ ✔ Container friendlyhello-web-2    Started
+ ✔ Container friendlyhello-web-3    Started
+ ✔ Container friendlyhello-web-4    Started
+ ✔ Container friendlyhello-web-5    Started
+ ✔ Container friendlyhello-lb-1     Started
 ```
 
-Podemos comprobar como del servicio web nos ha iniciado 5 instancias, cada uno con su sufijo numérico correspondiente. Si usamos `docker ps` para ver los contenedores disponibles tendremos:
+Podemos comprobar que del servicio `web` se han iniciado 5 instancias, cada una con su sufijo numérico. Si usamos `docker ps` para ver los contenedores, tendremos algo así:
 
 ```console
 $ docker ps
-CONTAINER ID  IMAGE                [...]   PORTS                                    NAMES
-77acae1d0567  dockercloud/haproxy  [...]   443/tcp, 1936/tcp, 0.0.0.0:4000->80/tcp  friendlyhello_lb_1
-5f12fb8b80c8  friendlyhello_web    [...]   80/tcp                                   friendlyhello_web_5
-fb0024591665  friendlyhello_web    [...]   80/tcp                                   friendlyhello_web_2
-a20d20bdd129  friendlyhello_web    [...]   80/tcp                                   friendlyhello_web_4
-53d7db212df8  friendlyhello_web    [...]   80/tcp                                   friendlyhello_web_3
-41218dbbb882  friendlyhello_web    [...]   80/tcp                                   friendlyhello_web_1
-06f5bf6ed070  redis                [...]   6379/tcp                                 friendlyhello_redis_1
+CONTAINER ID  IMAGE               [...]   PORTS                   NAMES
+77acae1d0567  nginx:1.27-alpine   [...]   0.0.0.0:4000->80/tcp    friendlyhello-lb-1
+5f12fb8b80c8  friendlyhello-web   [...]   80/tcp                  friendlyhello-web-5
+fb0024591665  friendlyhello-web   [...]   80/tcp                  friendlyhello-web-2
+a20d20bdd129  friendlyhello-web   [...]   80/tcp                  friendlyhello-web-4
+53d7db212df8  friendlyhello-web   [...]   80/tcp                  friendlyhello-web-3
+41218dbbb882  friendlyhello-web   [...]   80/tcp                  friendlyhello-web-1
+06f5bf6ed070  redis               [...]   6379/tcp                friendlyhello-redis-1
 ```
 
 Vamos a fijarnos en el `CONTAINER ID` y vamos a volver a abrir nuestra aplicación: [http://localhost:4000](http://localhost:4000).
 
-Si en esta ocasión vamos recargando la página, veremos como cambian los _hostnames_, que a su vez coinciden con los identificadores de los contenedores anteriores.
+Si en esta ocasión vamos recargando la página, veremos cómo cambian los _hostnames_, que a su vez coinciden con los identificadores de los contenedores anteriores. El contador, en cambio, sigue subiendo de uno en uno: todos los contenedores guardan las visitas en el mismo Redis.
+
+!!! tip "Lo mismo que en la guía"
+    Es el esquema de todo el tema: Nginx delante y los servidores de aplicaciones detrás, sin publicar ningún puerto. La diferencia es que aquí Nginx no habla FastCGI con PHP-FPM, sino HTTP con Gunicorn, y en vez de uno tiene cinco.
 
 !!! info
-    Esta no es la manera adecuada de hacer balanceo de carga, puesto que todos los contenedores están en la misma máquina, lo cual no tiene sentido. Solo es una demostración. Para hacer balanceo de carga real necesitaríamos tener o emular un clustes de máquinas y crear un enjambre (_swarm_).
+    Esta no es la manera adecuada de hacer balanceo de carga, puesto que todos los contenedores están en la misma máquina, lo cual no tiene sentido. Solo es una demostración. Para hacer balanceo de carga real necesitaríamos tener o emular un clúster de máquinas y crear un enjambre (_swarm_).
 
-Recuerda parar los contenedores y borrarlos con   
+Recuerda parar los contenedores y borrarlos con:
 
 ```
-docker compose stop
 docker compose down
-sudo rm -R -f ~/Sites/friendlyhello/data
 ```
+
+Si además quieres borrar el contador, añade `-v` para eliminar también el volumen `datos`.
 
 ## Compartir imágenes
 
