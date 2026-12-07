@@ -37,7 +37,7 @@ Realizaremos el despliegue manual de una aplicación ya previamente empaquetada 
 
     ![](P3_2/05.png)
 
-    No se está ejecutando el Servlet y si ves los mensajes ha encontrado un problema. Recuerda que al principio hablamos de los problemas de versiones de java y que a partir de la versión 11 de Java se renombraron las librerías java a jakarka. Este .war se compliló en una versión anterior y ahora no podemos desplegarlo. Aquí el problema de las versiones.
+    No se está ejecutando el servlet y, si miras los mensajes, verás que ha encontrado un problema. Recuerda lo que vimos en la [Práctica 2](P02-TomcatInstalacion.md): desde Tomcat 10, las librerías de servlets usan los paquetes *jakarta.\** en lugar de *javax.\**. Este .war se compiló para una versión anterior, con *javax.\**, y Tomcat 10 no puede ejecutarlo. Aquí tienes el problema de las versiones.
 
 ## Crear una aplicación nueva paso a paso
 
@@ -167,7 +167,7 @@ javac -classpath /usr/share/tomcat10/lib/servlet-api.jar hola1.java
 ¿Se ha podido complilar? Probablemente no, ¿verdad? Mira en los errores y recuerda lo que hemos hablado ya sobre las versiones de Java. ¿Se te ocurre dónde puede estar el error? 
 
 !!!Atención
-    Recuerda que comentamos que a partir de Java 11 las rutas de paquetes javax.* pasaron a jakarta.*. Prueba a cambiar las rutas en `hola1.java` y vuelve a complilar. ¿Se ha compilado bien ahora? Nuevamente, comprueba la importancia de usar las mismas versiones en desarrollo y despliegue.
+    Recuerda que desde Tomcat 10 (Jakarta EE 9) las rutas de paquetes *javax.\** pasaron a *jakarta.\**. Prueba a cambiar las rutas en `hola1.java` y vuelve a compilar. ¿Se ha compilado bien ahora? Nuevamente, comprueba la importancia de usar las mismas versiones en desarrollo y despliegue.
 
 Si no hay ningún problema el fichero `hola1.java` se compilará y aparecerá un fichero
 `hola1.class`.
