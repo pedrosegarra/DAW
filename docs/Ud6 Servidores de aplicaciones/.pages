@@ -1,4 +1,5 @@
 nav:
+    - index.md
     - T01.md
     - T02-GuiaServidorWebYAplicaciones.md
     - P01-EjercicioServidorWebYAplicaciones.md
