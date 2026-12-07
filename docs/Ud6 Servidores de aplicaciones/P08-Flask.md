@@ -156,20 +156,26 @@ Vamos a ello.
     ```
     Y tras crear los archivos, los editamos para dejarlos así:
 
-    application.py
-    ```bash 
+    `application.py`
+
+    ```python
     from flask import Flask
-        app=Flask(__name__)
-        @app.route('/')
-        def index():
-                '''Index page route'''
-                return '<h1>Aplicacion desplegada<h1>'
+
+    app = Flask(__name__)
+
+    @app.route('/')
+    def index():
+        '''Página principal'''
+        return '<h1>Aplicación desplegada</h1>'
     ```
-    wsgi.py
-    ```bash
+
+    `wsgi.py`
+
+    ```python
     from application import app
-        if __name__=='__main__':
-        app.run(debug=false)
+
+    if __name__ == '__main__':
+        app.run(debug=False)
     ```
 
 
