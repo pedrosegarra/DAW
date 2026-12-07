@@ -187,12 +187,11 @@ Lo que arranca la aplicación Flask:
 
 ```console
 $ docker run --rm -p 4000:80 friendlyhello
-    * Serving Flask app "app" (lazy loading)
-    * Environment: production
-    WARNING: Do not use the development server in a production environment.
-    Use a production WSGI server instead.
-    * Debug mode: off
-    * Running on http://0.0.0.0:80/ (Press CTRL+C to quit)
+    [...] [1] [INFO] Starting gunicorn 23.0.0
+    [...] [1] [INFO] Listening at: http://0.0.0.0:80 (1)
+    [...] [1] [INFO] Using worker: sync
+    [...] [7] [INFO] Booting worker with pid: 7
+    [...] [8] [INFO] Booting worker with pid: 8
 ```
 
 Comprobamos en el puerto 4000 si efectivamente está iniciada o no: [http://localhost:4000](http://localhost:4000).
@@ -212,10 +211,9 @@ En este caso nuestro contenedor no funciona por sí mismo. Es muy habitual que d
 
 Como vimos en el apartado anterior, vamos a aprovechar las características de _Compose_ para levantar nuestra aplicación.
 
-Vamos a crear el siguiente archivo _docker-compose.yaml_:
+Vamos a crear el siguiente archivo _compose.yaml_:
 
 ```yaml
-version: "3"
 services:
     web:
         build: .
@@ -223,11 +221,11 @@ services:
             - "4000:80"
     redis:
         image: redis
-        ports:
-            - "6379:6379"
         volumes:
-            - "./data:/data"
+            - "datos:/data"
         command: redis-server --appendonly yes
+volumes:
+    datos:
 ```
 
 La principal diferencia con respecto al capítulo anterior, es que en un servicio podemos indicar una imagen (parámetro `imagen`) o un _build context_ (parámetro `build`). 
@@ -237,7 +235,7 @@ Esta es una manera de integrar las dos herramientas que nos proporciona _Docker_
 Ahora ya podemos lanzarla con 
 
 ```
-docker-compose up
+docker compose up --build
 ```
 
 Accede ahora con el navegador a [http://localhost:4000/](http://localhost:4000/) y comprueba como tras cada nuevo acceso se va incrementando el contador.
@@ -245,8 +243,8 @@ Accede ahora con el navegador a [http://localhost:4000/](http://localhost:4000/)
 Recuerda parar los contenedores y borrarlos con   
 
 ```
-docker-compose stop
-docker-compose down
+docker compose stop
+docker compose down
 ```
 
 Y en este caso se nos crea un directorio data sobre el que no tenemos permisos y deberemos borrar para el siguiente apartado:
