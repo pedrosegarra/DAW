@@ -8,25 +8,25 @@
       
       
       
-        <link rel="canonical" href="https://pedrosegarra.github.io/DAW/Ud6%20Servidores%20de%20aplicaciones/P01-TomcatInstalacion/">
+        <link rel="canonical" href="https://pedrosegarra.github.io/DAW/Ud6%20Servidores%20de%20aplicaciones/P04-TomcatMaven/">
       
       
-        <link rel="prev" href="../T03/">
+        <link rel="prev" href="../P03-TomcatDespliegue/">
       
       
-        <link rel="next" href="../P02-TomcatDespliegue/">
+        <link rel="next" href="../T06/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.20">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.18">
     
     
       
-        <title>Práctica 1: Instalación de Tomcat. - Despliegue de aplicaciones web</title>
+        <title>Práctica 4: Despliegue en Tomcat con Maven - Despliegue de aplicaciones web</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.e53b48f4.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.7e37652d.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
@@ -86,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#practica-1-instalacion-de-tomcat" class="md-skip">
+        <a href="#practica-4-despliegue-en-tomcat-con-maven" class="md-skip">
           Saltar a contenido
         </a>
       
@@ -121,7 +121,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Práctica 1: Instalación de Tomcat.
+              Práctica 4: Despliegue en Tomcat con Maven
             
           </span>
         </div>
@@ -1704,6 +1704,29 @@
   
   
     <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Servidores de aplicaciones y despliegue
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../T01/" class="md-nav__link">
         
   
@@ -1727,7 +1750,76 @@
   
   
     <li class="md-nav__item">
-      <a href="../T02/" class="md-nav__link">
+      <a href="../T02-GuiaServidorWebYAplicaciones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Guía: servidor web y servidor de aplicaciones con Docker
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../P01-EjercicioServidorWebYAplicaciones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Práctica 1: Servidor web y servidor de aplicaciones separados
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../T03-DockerImagenesContenedoresVolumenes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Imágenes, contenedores y volúmenes: cómo se actualiza un servicio sin perder los datos
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../T04/" class="md-nav__link">
         
   
   
@@ -1750,12 +1842,58 @@
   
   
     <li class="md-nav__item">
-      <a href="../T03/" class="md-nav__link">
+      <a href="../T05/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     3. Despliegue de aplicaciones Java
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../P02-TomcatInstalacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Práctica 2: Instalación de Tomcat.
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../P03-TomcatDespliegue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Práctica 3: Despliegue de aplicaciones con Tomcat.
     
   </span>
   
@@ -1787,7 +1925,7 @@
   
   
   <span class="md-ellipsis">
-    Práctica 1: Instalación de Tomcat.
+    Práctica 4: Despliegue en Tomcat con Maven
     
   </span>
   
@@ -1800,7 +1938,7 @@
   
   
   <span class="md-ellipsis">
-    Práctica 1: Instalación de Tomcat.
+    Práctica 4: Despliegue en Tomcat con Maven
     
   </span>
   
@@ -1823,56 +1961,55 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#introduccion" class="md-nav__link">
+  <a href="#instalacion-de-maven" class="md-nav__link">
     <span class="md-ellipsis">
-      Introducción
+      Instalación de Maven
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Introducción">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configuracion-de-maven" class="md-nav__link">
+    <span class="md-ellipsis">
+      Configuración de Maven
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#despliegue-de-un-proyecto-ya-preparado" class="md-nav__link">
+    <span class="md-ellipsis">
+      Despliegue de un proyecto ya preparado.
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#despliegue-de-un-proyecto-nuevo" class="md-nav__link">
+    <span class="md-ellipsis">
+      Despliegue de un proyecto nuevo
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#para-saber-mas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Para saber más
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Para saber más">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#instalacion-de-tomcat" class="md-nav__link">
+  <a href="#cuestiones" class="md-nav__link">
     <span class="md-ellipsis">
-      Instalación de Tomcat
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Instalación de Tomcat">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#creacion-de-la-maquina-virtual" class="md-nav__link">
-    <span class="md-ellipsis">
-      Creación de la máquina virtual
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#instalacion-de-java" class="md-nav__link">
-    <span class="md-ellipsis">
-      Instalación de Java
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#instalacion-de-apache-tomcat" class="md-nav__link">
-    <span class="md-ellipsis">
-      Instalación de Apache Tomcat
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#gestionar-de-forma-grafica-tomcat-y-creacion-de-usuario-de-tomcat" class="md-nav__link">
-    <span class="md-ellipsis">
-      Gestionar de forma gráfica Tomcat y creación de usuario de Tomcat.
+      Cuestiones
     </span>
   </a>
   
@@ -1882,9 +2019,13 @@
     </nav>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#referencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      Referencias
+    </span>
+  </a>
   
 </li>
       
@@ -1904,53 +2045,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../P02-TomcatDespliegue/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Práctica 2: Despliegue de aplicaciones con Tomcat.
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P03-TomcatMaven/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Práctica 3: Despliegue en Tomcat con Maven
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../T04/" class="md-nav__link">
+      <a href="../T06/" class="md-nav__link">
         
   
   
@@ -1973,12 +2068,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P04-NodeJS-Express/" class="md-nav__link">
+      <a href="../P05-NodeJS-Express/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 4 - Despliegue de aplicaciones con Node Express
+    Práctica 5 - Despliegue de aplicaciones con Node Express
     
   </span>
   
@@ -1996,12 +2091,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P05-DockerizacionNodeJs/" class="md-nav__link">
+      <a href="../P06-DockerizacionNodeJs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 5 - Dockerización del despliegue de una aplicación con Node.js
+    Práctica 6 - Dockerización del despliegue de una aplicación con Node.js
     
   </span>
   
@@ -2019,35 +2114,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P06-Cluster/" class="md-nav__link">
+      <a href="../P07-Cluster/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 6 - Despliegue de una aplicación "clusterizada" con Node Express
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P07-Netlify/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Práctica  7 - Despliegue de una aplicación en Netlify (Paas)
+    Práctica 7 - Despliegue de una aplicación "clusterizada" con Node Express
     
   </span>
   
@@ -2111,35 +2183,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P10-GuiaServidorWebYAplicaciones/" class="md-nav__link">
+      <a href="../P10-Netlify/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Guía: servidor web y servidor de aplicaciones con Docker
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P11-EjercicioServidorWebYAplicaciones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Ejercicio guiado: servidor web y servidor de aplicaciones separados
+    Práctica 10 - Despliegue de una aplicación en Netlify (PaaS)
     
   </span>
   
@@ -2163,52 +2212,6 @@
   
   <span class="md-ellipsis">
     Práctica Voluntaria 1 - Despliegue de una aplicación Node.js en Heroku (PaaS)
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../T07/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    5. CI/CD (Continous Integration/Continous Deployment-Delivery).
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../T08-DockerImagenesContenedoresVolumenes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Imágenes, contenedores y volúmenes: cómo se actualiza un servicio sin perder los datos
     
   </span>
   
@@ -2271,6 +2274,29 @@
   
   
     <li class="md-nav__item">
+      <a href="../../Ud7%20CI-CD/Ud8_0_introduccion_cicd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    8.0 - Introducción a la CI/CD
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../Ud7%20CI-CD/Ud8_1_cicd/" class="md-nav__link">
         
   
@@ -2302,10 +2328,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
         
           
-          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
             
   
   
@@ -2318,8 +2344,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
             <span class="md-nav__icon md-icon"></span>
             Prácticas
           </label>
@@ -2379,82 +2405,200 @@
 
 
 
-<h1 id="practica-1-instalacion-de-tomcat">Práctica 1: Instalación de Tomcat</h1>
-<h2 id="introduccion">Introducción</h2>
-<p>Recordamos que estamos en el apartado de "Despliegue de aplicaciones Java" y, com ya vimos en la teoría, Tomcat es una de las opciones para este tipo de despliegues.</p>
-<p>En esta práctica vamos a instalar el servidor de aplicaciones Apache Tomcat en su última versión disponible.</p>
-<p>Si consultamos el apartado de <a href="https://tomcat.apache.org/whichversion.html" target="_blank">versiones de Tomcat</a> en su página oficial, nos daremos cuenta de que la última versión estable disponible en el momento de redacción de esta práctica es la 10.1.15 que soporta versiones de Java 11 y posteriores. Esto podría hacer que algunos despliegues que realicemos con ficheros .war desarrollados en versiones anteriores de java planteen problemas. Esto nos servirá para ver la importancia de usar las mismas versiones en fase de desarrollo y fase de despliegue y acordar entre desarrolladores y encargados de despliegue cualquier actualización antes de llevarla a cabo.</p>
-<p>En Java 9 se introdujeron novedades como un nuevo sistema de módulos (Jigsaw), <a href="https://blog.codmind.com/java-9-analisis-de-las-novedades/" target="_blank">entre otras</a>.</p>
-<p>En Java 11 se dio un paso más al haber renombrado completamente las rutas de paquetes <em>"javax.*"</em> a <em>"jakarta.*"</em>. Oracle, a pesar de haber hecho público el desarrollo de Java, no hizo lo mismo con su nombre. Por tanto, si el paquete a desplegar ya está compilado, poco podemos hacer. Pero si disponemos del código fuente y nos da un error de complilación, podemos mirar si los paquetes que está usando son los <em>"javax.*"</em> y sustituirlos por <em>"jakarta.*"</em> e intentar complilar de nuevo.</p>
-<h3 id="instalacion-de-tomcat">Instalación de Tomcat</h3>
-<p>Esta práctica es muy sencilla y va a consistir en realizar la instalación del servidor de aplicaciones Tomcat, en una máquina virtual Debian.</p>
-<p><img alt="" src="../../img/tomcat-logo.png" /></p>
-<h4 id="creacion-de-la-maquina-virtual">Creación de la máquina virtual</h4>
-<p>Para empezar, entra en AWS Academy y crea un nuevo EC2 Debian con estas características. </p>
+<h1 id="practica-4-despliegue-en-tomcat-con-maven">Práctica 4: Despliegue en Tomcat con Maven</h1>
+<p>Apache Maven es una herramienta de gestión de proyectos ampliamente utilizada en el desarrollo de software. Proporciona una forma eficiente de administrar la construcción, el ciclo de vida y las dependencias de proyectos Java y otros lenguajes de programación. Con Maven, los desarrolladores pueden automatizar la compilación, la prueba y la distribución de sus proyectos, lo que simplifica el proceso de desarrollo y garantiza la consistencia en la gestión de proyectos a lo largo del tiempo. Además, Maven facilita la colaboración en proyectos de código abierto al proporcionar una forma estándar de compartir y gestionar bibliotecas y dependencias.</p>
+<p>Al integrar Maven con Tomcat, se obtiene una forma eficiente de administrar y desplegar aplicaciones web Java en un servidor Tomcat. Maven facilita la gestión de dependencias, la construcción de proyectos y la automatización de tareas de despliegue, lo que agiliza el ciclo de desarrollo y garantiza una gestión más consistente de las aplicaciones web en el servidor Tomcat.</p>
+<h2 id="instalacion-de-maven">Instalación de Maven</h2>
+<p>Para instalar Maven en nuestro Debian tenemos, de nuevo, dos opciones:</p>
 <ul>
-<li>Llámale PTomcat.</li>
-<li>Dale los recursos que te ofrece por defecto.</li>
-<li>El acceso al servidor Tomcat se realiza por el puerto TCP 8080. Puedes modificar el Grupo de seguridad ahora para permitir el acceso por http, https y TCP 8080 ahora o editarlo más tarde.</li>
+<li>
+<p>Instalación mediante gestor de paquetes APT</p>
+</li>
+<li>
+<p>Instalación manual</p>
+</li>
 </ul>
-<h4 id="instalacion-de-java">Instalación de Java</h4>
-<p>Una vez creada, entra como administrador y vamos a instalar Java en primer lugar.</p>
+<p>La primera, <u>recomendada</u>,  es mucho más sencilla y automatizada (establece todos los paths y variables de entorno), aunque con la segunda se podría conseguir un paquete más actualizado.</p>
+<p>Ambos métodos vienen explicados <a href="https://www.how2shout.com/linux/how-to-install-apache-maven-on-debian-11-bullseye/">aquí</a></p>
+<p>Si decidimos seguir el primer método, el más sencillo, vemos que es tan simple como actualizar los repositorios:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>update
+</code></pre></div>
+<p>E instalar Maven</p>
+<p><div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>maven
+</code></pre></div>
+Para comprobar que todo ha ido correctamente, podemos ver la versión instalada de Maven:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>mvn<span class="w"> </span>--v
+</code></pre></div>
+<p>Pero antes de pasar a integrar Tomcat con Maven hemos de tener algunos conocimientos básicos de Maven. Para ello realizaremos esta breve práctica: <a href="https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html" target="_blank">Maven in 5 minutes</a>. Aquí aprenderemos conceptos básicos cómo:</p>
+<ul>
+<li>Cómo crear un proyecto </li>
+<li>La estructura de carpetas de un proyecto </li>
+<li>El fichero POM</li>
+<li>Compilar un proyecto</li>
+<li>Las fases de un proyecto</li>
+</ul>
+<p>No intentes seguir la práctica sin haber comprendido antes todo lo anterior o no sabrás qué estás haciendo</p>
+<h2 id="configuracion-de-maven">Configuración de Maven</h2>
+<p>Para poder realizar despliegues en nuestro Tomcat previamente instalado, necesitamos realizar la configuración adecuada para Maven. Ya sabemos que esto en Linux significa editar los archivos de configuración adecuados. Vamos a ello.</p>
+<p><strong>1.Creación de usuario para Maven</strong></p>
+<p>En primer lugar necesitamos asegurarnos de que en el apartado anterior de la práctica hemos añadido todos los usuarios necesarios, así como sus respectivos roles. Ahora debemos añadir el rol de <code>manager-script</code> para permitir que Maven se autentique contra Tomcat y pueda realizar el despliegue.</p>
+<p>Los roles utilizados por Tomcat vienen detallados en <a href="https://tomcat.apache.org/tomcat-9.0-doc/manager-howto.html" target="_blank">su documentación</a>, que merece ser consultada:</p>
+<p><img alt="" src="../P3_3/01.png" /></p>
+<p>En dicha documentación se nos indica que, por temas de seguridad, es recomendable no otorgar los roles de <strong>manager-script</strong> o <strong>manager-jmx</strong> al mismo usuario que tenga el rol de <strong>manager-gui</strong>. </p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<div class="highlight"><pre><span></span><code>Tendremos dos usuarios, uno para la GUI y otro exclusivamente para hacer los deploys de Maven.
+</code></pre></div>
+</div>
+<p>Así las cosas, modificamos el archivo <code>/etc/tomcat10/tomcat-users.xml</code> acorde a nuestras necesidades. Añadiremos un usuario "despliegues" con password "ieselcaminas":</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="w">     </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;admin-gui&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">     </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;manager-gui&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">     </span><span class="nt">&lt;role</span><span class="w"> </span><span class="na">rolename=</span><span class="s">&quot;manager-script&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">     </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;admin&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;ieselcaminas&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;admin-gui,manager-gui&quot;</span><span class="nt">/&gt;</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">     </span><span class="nt">&lt;user</span><span class="w"> </span><span class="na">username=</span><span class="s">&quot;despliegues&quot;</span><span class="w"> </span><span class="na">password=</span><span class="s">&quot;ieselcaminas&quot;</span><span class="w"> </span><span class="na">roles=</span><span class="s">&quot;manager-script&quot;</span><span class="nt">/&gt;</span>
+</code></pre></div>
+<p>Como hemos hecho cambios en la configuración de Tomcat deberemos reiniciarlo</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="w">     </span>sudo<span class="w"> </span>systemctl<span class="w"> </span>restart<span class="w"> </span>tomcat10.service
+</code></pre></div>
+<p><strong>2.Indicar a Maven sobre el servidor que vamos a desplegar (en nuestro caso TOMCAT)</strong></p>
+<p>Editar el archivo <code>/etc/maven/settings.xml</code>  para indicarle a Maven un identificador para el servidor sobre el que vamos a desplegar. No es más que un nombre, le pondremos <strong>DesplieguesTomcat</strong>, pero podría ser cualquier cosa. El usuario y password serán los que definimos antes en <code>tomcat-users.xml</code>. Todo esto se hará dentro del bloque <em>servers</em> del XML:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="w">    </span><span class="nt">&lt;server&gt;</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">      </span><span class="nt">&lt;id&gt;</span>DesplieguesTomcat<span class="nt">&lt;/id&gt;</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">      </span><span class="nt">&lt;username&gt;</span>despliegues<span class="nt">&lt;/username&gt;</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">      </span><span class="nt">&lt;password&gt;</span>ieselcaminas<span class="nt">&lt;/password&gt;</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="nt">&lt;/server&gt;</span>
+</code></pre></div>
+<p>Ya tenemos Maven y Tomcat preparados para trabajar juntos. Veamos cómo desplegar ahora un proyecto.</p>
+<h2 id="despliegue-de-un-proyecto-ya-preparado">Despliegue de un proyecto ya preparado.</h2>
+<p>Empezaremos desplegando un proyecto que ya está preparado para ser desplegado con Maven. Para ello clonaremos el proyecto "rock-paper-scissors" de GitHub. Colócate en un directorio de tu elección y ejecuta lo siguiente. Igual tienes que instalar git antes, pero ya sabes cómo hacerlo.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/cameronmcnz/rock-paper-scissors.git
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="nb">cd</span><span class="w"> </span>rock*
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>git<span class="w"> </span>checkout<span class="w"> </span>patch-1
+</code></pre></div>
+<p>Como ya vimos en el taller de Git, estamos clonando un proyecto de GitHub y colocándonos en la rama patch-1. Ten en cuenta el comando para cambiar a la rama <code>patch-1</code>. La rama <code>master</code> compilará en un archivo JAR integrado, lo cual no es lo que deseamos aquí. En su lugar, queremos que el proyecto compile en un archivo WAR para implementarlo en Tomcat con Maven.</p>
+<p>Ahora debemos modificar el <code>POM</code> del proyecto para que haga referencia a que el despliegue se realice con el plugin de Maven para Tomcat. </p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>No existen plugins <strong>oficiales</strong> para Tomcat más allá de la versión 7 del servidor. No obstante, el plugin para  Tomcat 7 sigue funcionando correctamente con Tomcat 9. </p>
+<p>Otra opción sería utilizar el plugin <a href="https://codehaus-cargo.github.io/cargo/Home.html">Cargo</a></p>
+</div>
+<p>Donde lo que añadimos es el bloque <code>&lt;plugin&gt;</code> dentro del bloque <code>&lt;plugins&gt;</code>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="l l-Scalar l-Scalar-Plain">&lt;build&gt;</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">&lt;finalName&gt;roshambo&lt;/finalName&gt;</span><span class="w"> </span><span class="c1">#(1)</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">&lt;plugins&gt;</span><span class="w"> </span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;plugin&gt;</span>
+</span><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;groupId&gt;org.apache.tomcat.maven&lt;/groupId&gt;</span>
+</span><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;artifactId&gt;tomcat7-maven-plugin&lt;/artifactId&gt;</span>
+</span><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;version&gt;2.2&lt;/version&gt;</span>
+</span><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;configuration&gt;</span>
+</span><a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;url&gt;http://localhost:8080/manager/text&lt;/url&gt;</span><span class="w"> </span><span class="c1">#(2)</span>
+</span><a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;server&gt;DesplieguesTomcat&lt;/server&gt;</span><span class="w"> </span><span class="c1">#(3)</span>
+</span><a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;path&gt;/rps&lt;/path&gt;</span><span class="w"> </span><span class="c1">#(4)</span>
+</span><a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;/configuration&gt;</span>
+</span><a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;/plugin&gt;</span>
+</span><a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">&lt;/plugins&gt;</span>
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="l l-Scalar l-Scalar-Plain">&lt;/build&gt;</span>
+</code></pre></div>
 <ol>
 <li>
-<p>Comprobar si está instalado:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>java<span class="w"> </span>--version
-</code></pre></div>
-<p>En caso de no estarlo lo indicará</p>
+<p>Nombre final del ejecutable que se va a generar. No has de cambiarlo</p>
 </li>
 <li>
-<p>De no estar instalado lo haremos con:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt-get<span class="w"> </span>upgrade
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>default-jdk
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>default-jre
-</code></pre></div>
-<p>Volver a comprobar: <code>java --version</code></p>
-<p>Debería aparecer una pantalla como esta:</p>
-<p><img alt="" src="../P3_1/01.png" /></p>
+<p>URL del servidor Tomcat donde se hará el despliegue. Como en nuestro caso Maven y Tomcat están en el mismo servidor, la URL corresponde a localhost. Esta URL debe ir seguida por <code>/manager/text</code>, tal y como leemos en la <a href="https://tomcat.apache.org/maven-plugin-2.2/">documentación del plugin</a>. Esto no hemos de modificarlo.</p>
+</li>
+<li>
+<p>Nombre del server donde se va a desplegar la aplicación. El nombre debe ser consistente con lo que hayamos puesto en el <code>settings.xml</code> del paso anterior.</p>
+</li>
+<li>
+<p>Nombre que la aplicación utilizará en el path de la URL</p>
 </li>
 </ol>
-<p>Una vez Java instalado pasamos a la instalación del servidor TOMCAT propiamente dicho.</p>
-<h4 id="instalacion-de-apache-tomcat">Instalación de Apache Tomcat</h4>
-<p>Se puede hacer tanto con el administrador de paquetes <code>apt</code> como de forma manual. La <u>forma más recomendable</u> por su sencillez es la primera.</p>
-<p>Ejecutamos</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>sudo<span class="w"> </span>apt-get<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>tomcat10<span class="w"> </span>tomcat10-admin
+<p>El paso final consiste en ejecutar un "build" de Maven mientras también invocas la función de implementación del complemento Tomcat-Maven, lo cual puedes hacer con el siguiente comando:</p>
+<p><code>mvn tomcat7:deploy</code></p>
+<p>Si todo va bien responderá algo así:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>Deploying<span class="w"> </span>war<span class="w"> </span>to<span class="w"> </span>http://localhost:8080/rps<span class="w">  </span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>Uploading:<span class="w"> </span>http://localhost:8080/manager/text/deploy?path<span class="o">=</span>%2Frps
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>Uploaded:<span class="w"> </span>http://localhost:8080/manager/text/deploy?path<span class="o">=</span>%2Frps<span class="w"> </span><span class="o">(</span><span class="m">11</span><span class="w"> </span>KB<span class="w"> </span>at<span class="w"> </span><span class="m">2586</span>.4<span class="w"> </span>KB/sec<span class="o">)</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>
+<a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>tomcatManager<span class="w"> </span>status<span class="w"> </span>code:200,<span class="w"> </span>ReasonPhrase:
+<a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>OK<span class="w"> </span>-<span class="w"> </span>Deployed<span class="w"> </span>application<span class="w"> </span>at<span class="w"> </span>context<span class="w"> </span>path<span class="w"> </span><span class="o">[</span>/rps<span class="o">]</span>
+<a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>------------------------------------------------------------------------
+<a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>BUILD<span class="w"> </span>SUCCESS
+<a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>------------------------------------------------------------------------
+<a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>Total<span class="w"> </span>time:<span class="w">  </span><span class="m">6</span>.256<span class="w"> </span>s
+<a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>Finished<span class="w"> </span>at:<span class="w"> </span><span class="m">2023</span>-09-10T18:41:06Z
+<a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a><span class="o">[</span>INFO<span class="o">]</span><span class="w"> </span>------------------------------------------------------------------------
 </code></pre></div>
-<p>Comprobamos si está instalado</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>systemctl<span class="w"> </span>status<span class="w"> </span>tomcat10
-</code></pre></div>
-<p>Y comproblamos que está correctamente instalado.</p>
-<p><img alt="" src="../P3_1/02.png" /></p>
-<p>Presionaremos la tecla q para volver al prompt.</p>
-<p>Ahora <strong>comprueba que tienes acceso al servidor</strong> escribiendo en un navegador en tu equipo local <code>http://IP_SERVIDOR:8080</code> debe aparecer la siguiente pantalla. Fíjate que estamos accediendo por http (no https) y por el puerto 8080. Si no modificaste el Grupo de Seguridad en AWS para permitir el acceso a este puerto, hazlo ahora.</p>
-<p><img alt="" src="../P3_1/03.png" /></p>
-<h4 id="gestionar-de-forma-grafica-tomcat-y-creacion-de-usuario-de-tomcat">Gestionar de forma gráfica Tomcat y creación de usuario de Tomcat.</h4>
-<p>Para gestionar Tomcat de forma gráfica, tenemos un interfaz gráfico al que se accede mediante <strong><code>http://IP_SERVIDOR:8080/manager</code></strong>. </p>
-<p>Si intentas acceder verás que te pide un usuario y una contraseña y no podrás acceder. Hemos de crear un usuario de Tomcat con esos permisos. </p>
-<p>Vamos a crearlo modificando el archivo <code>/etc/tomcat10/tomcat-users.xml</code> (con el
-editor que quieras).</p>
-<p>Merece la pena dedicarle un tiempo a leer ese fichero. Verás que Tomcat tiene una serie de roles administrativos predefinidos. Hemos de activar aquellos que queramos y luego asignarlos a los usuarios que deseemos. 
-Para poder tener acceso al:</p>
+<p>Fíjate que informe que está desplegando el war. Y que es un BUIL SUCCESS.</p>
+<p>Después de ejecutar el comando de instalación de Maven, notarás que sucedieron dos cosas muy interesantes:</p>
+<ol>
+<li>Se ha guardado un archivo llamado "rps.war" en el directorio webapps de Tomcat <code>/var/lib/tomcat10/webapps</code>.</li>
+<li>La carpeta webapps tiene un nuevo subdirectorio llamado "rps".</li>
+</ol>
+<p>La nueva aplicación te aparecerá en el Gestor de Aplicaciones Web de Tomcat.</p>
+<p><img alt="" src="../P3_3/02.png" /></p>
+<p>Y si la ejecutamos podremos comprobar su funcionamiento. Se trata del famoso juego piedra-papel-tijeras.</p>
+<p><img alt="" src="../P3_3/03.gif" /></p>
+<p>Como referencia, los comandos que se utilizan en Maven para desplegar, volver a desplegar o replegar una aplicación, son:</p>
 <ul>
-<li><strong>"Gestor de Aplicaciones Web de Tomcat"</strong> deberemos activar el rol <strong>"manager-gui"</strong>.</li>
-<li><strong>"Gestor de Máquina Virtual de Tomcat"</strong> necesitaremos activar el rol <strong>"admin-gui"</strong>.</li>
+<li><code>mvn tomcat7:deploy</code></li>
+<li><code>mvn tomcat7:redeploy</code></li>
+<li><code>mvn tomcat7:undeploy</code></li>
 </ul>
-<p><div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>nano<span class="w"> </span>/etc/tomcat10/tomcat-users.xml
+<h2 id="despliegue-de-un-proyecto-nuevo">Despliegue de un proyecto nuevo</h2>
+<p>En el paso anterior hemos desplegado un proyecto que hemos descargado de GitHub y que ya estaba preparado para ser desplegado con Maven. Ahora vamos a crear una una aplicación Java <u>de prueba</u> desde cero para ver si podemos desplegarla sobre la arquitectura que hemos montado. </p>
+<p>Para ello colócate en el directorio en el que quieras crear la estructura de carpetas de Maven y ejecuta el comando:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="w">    </span>mvn<span class="w"> </span>archetype:generate<span class="w"> </span>-DgroupId<span class="o">=</span>IESElCaminas<span class="w"> </span>-DartifactId<span class="o">=</span>miapp<span class="w"> </span>-DarchetypeArtifactId<span class="o">=</span>maven-archetype-webapp<span class="w"> </span>-DinteractiveMode<span class="o">=</span><span class="nb">false</span>
 </code></pre></div>
-Añade las siguientes líneas antes del cierre </tomcat users>.</p>
-<p><div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="w">  </span>&lt;role<span class="w"> </span><span class="nv">rolename</span><span class="o">=</span><span class="s2">&quot;manager-gui&quot;</span>/&gt;
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span>&lt;role<span class="w"> </span><span class="nv">rolename</span><span class="o">=</span><span class="s2">&quot;admin-gui&quot;</span>/&gt;
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">  </span>&lt;user<span class="w"> </span><span class="nv">username</span><span class="o">=</span><span class="s2">&quot;admin&quot;</span><span class="w"> </span><span class="nv">password</span><span class="o">=</span><span class="s2">&quot;ieselcaminas&quot;</span><span class="w"> </span><span class="nv">roles</span><span class="o">=</span><span class="s2">&quot;admin-gui,manager-gui&quot;</span>/&gt;
+<p>Podéis sustituir los valores de <code>groupID</code> (nombre organización) y <code>artifactId</code> (nombre de la aplicación) por lo que queráis.</p>
+<p>Comprueba que se ha creado un directorio <code>miapp</code> donde habías ejecutado el comando. Entra dentro y comprueba que tienes el archivo <code>pom.xml</code> y el directorio <code>src</code>. Edita el POM e incluye la sección del plugin de tomcat7-maven en la sección de <code>&lt;plugins&gt;</code> como en el caso anterior. En este caso, además, deberemos incluir el plugin "maven-war" que nos permitirá compilar un archivo .war compatible con el plugin tomcat7-maven. Por tanto, incluiremos 2 bloques <code>&lt;plugin&gt;</code> dentro de la sección <code>&lt;plugins&gt;</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">&lt;build&gt;</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">&lt;finalName&gt;miapp&lt;/finalName&gt;</span>
+<a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a><span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">&lt;plugins&gt;</span><span class="w">  </span>
+<a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;plugin&gt;</span>
+</span><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;groupId&gt;org.apache.maven.plugins&lt;/groupId&gt;</span>
+</span><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;artifactId&gt;maven-war-plugin&lt;/artifactId&gt;</span>
+</span><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;version&gt;3.4.0&lt;/version&gt;</span>
+</span><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;/plugin&gt;</span>
+</span><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;plugin&gt;</span>
+</span><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;groupId&gt;org.apache.tomcat.maven&lt;/groupId&gt;</span>
+</span><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;artifactId&gt;tomcat7-maven-plugin&lt;/artifactId&gt;</span>
+</span><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;version&gt;2.2&lt;/version&gt;</span>
+</span><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;configuration&gt;</span>
+</span><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a><span class="hll"><span class="w">                </span><span class="l l-Scalar l-Scalar-Plain">&lt;url&gt;http://localhost:8080/manager/text&lt;/url&gt;</span>
+</span><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a><span class="hll"><span class="w">                </span><span class="l l-Scalar l-Scalar-Plain">&lt;server&gt;DesplieguesTomcat&lt;/server&gt;</span>
+</span><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a><span class="hll"><span class="w">                </span><span class="l l-Scalar l-Scalar-Plain">&lt;path&gt;/miapp&lt;/path&gt;</span>
+</span><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a><span class="hll"><span class="w">            </span><span class="l l-Scalar l-Scalar-Plain">&lt;/configuration&gt;</span>
+</span><a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a><span class="hll"><span class="w">        </span><span class="l l-Scalar l-Scalar-Plain">&lt;/plugin&gt;</span>
+</span><a id="__codelineno-10-19" name="__codelineno-10-19" href="#__codelineno-10-19"></a><span class="w">    </span><span class="l l-Scalar l-Scalar-Plain">&lt;/plugins&gt;</span>
+<a id="__codelineno-10-20" name="__codelineno-10-20" href="#__codelineno-10-20"></a><span class="l l-Scalar l-Scalar-Plain">&lt;/build&gt;</span>
 </code></pre></div>
-Así pues, crearemos un usuario llamado "<strong>admin</strong>" con password "<strong>ieselcaminas</strong>" al que le asignaremos esos dos roles, <strong>admin-gui</strong> y <strong>manager-gui</strong>. </p>
-<p>Reinicia tomcat: <code>sudo systemctl restart tomcat10</code></p>
-<p>Comprueba el estado: <code>sudo systemctl status tomcat10</code></p>
-<p>Accede ahora a <code>http://IP_SERVIDOR:8080/manager</code>, introduce el usuario y contraseña creado y deberías acceder al "Gestor de Aplicaciones Web de Tomcat".</p>
-<p><img alt="" src="../P3_1/04.png" /></p>
-<p>Accede ahora a <code>http://IP_SERVIDOR:8080/host-manager</code>, introduce el usuario y contraseña creado y deberías acceder al "Gestor de Máquina Virtual de Tomcat".</p>
-<p><img alt="" src="../P3_1/05.png" /></p>
+<p>Ya puedes desplegar la aplicación con </p>
+<p><code>mvn tomcat7:deploy</code></p>
+<p>Comprueba nuevamente que puedes verla en el Gestor de Aplicaciones Web de Tomcat y que puedes ejecutarla. En este caso es un simple "Hello world!". Navega la estructura de directorios que Maven ha creado en el directorio <code>miapp</code>. Fíjate cómo es la misma que creamos manualmente en la práctica anterior. Y compara el proceso que seguimos en la anterior práctica creando y editando el fichero index.html, web.xml, compilando la aplicación para generar el .war, etc. Maven ha hecho todo eso por nosotros con un solo comando <code>mvn tomcat7:deploy</code>.</p>
+<h2 id="para-saber-mas">Para saber más</h2>
+<p>Hemos usado el plugin tomcat7-maven para realizar los despliegues. Pero no es el único. Otro plugin, de funcionamiento parecido es "cargo".</p>
+<p>En este enlace tienes un ejemplo de cómo realizar un despliegue utilizando "cargo":</p>
+<p><a href="https://devopspilot.com/content/tomcat/tutorials/how-to-deploy-java-application-to-tomcat-using-maven.html">How to deploy the java application to Tomcat 9 webserver using Maven</a></p>
+<h3 id="cuestiones">Cuestiones</h3>
+<p>Habéis visto que los archivos de configuración que hemos tocado contienen contraseñas en texto plano, por lo que cualquiera con acceso a ellos obtendría las credenciales de nuestras herramientas. </p>
+<p>En principio esto representa un gran riesgo de seguridad, ¿sabrías razonar o averigüar por qué esto está diseñado de esta forma?</p>
+<h2 id="referencias">Referencias</h2>
+<p><a href="https://www.how2shout.com/linux/install-apache-tomcat-10-on-debian-11-linux/">Tutorial Tomcat I</a></p>
+<p><a href="https://www.linuxtechi.com/how-to-install-apache-tomcat-on-debian/">Tutorial Tomcat II</a></p>
+<p><a href="https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-10-on-ubuntu-20-04">Tutorial Tomcat para Ubuntu</a></p>
+<p><a href="https://www.how2shout.com/linux/how-to-install-apache-maven-on-debian-11-bullseye/">Instalación Maven</a></p>
+<p><a href="https://www.nestoralmeida.com/jsf-3-0-en-tomcat-10-con-java-11/#9-renombrar-javax-a-jakarta">JSF 3.0 en Tomcat 10 con Java 11</a></p>
+<p><a href="https://www.adictosaltrabajo.com/2019/05/21/migracion-de-java-8-a-java-11/">Migración de Java 8 a Java 11</a></p>
+<p><a href="https://developpaper.com/install-and-configure-jdk11-tomcat-maven-under-linux-system/">Install and configure jdk11 + Tomcat + Maven under Linux system</a></p>
+<p><a href="https://www.theserverside.com/video/Step-by-step-Maven-Tomcat-WAR-file-deploy-example">Step-by-step Maven Tomcat WAR file deploy example</a></p>
+<p><a href="https://www.how2shout.com/linux/how-to-install-apache-maven-on-debian-11-bullseye/">How to Install Apache Maven on Debian 11 Bullseye</a></p>
+<p><a href="https://www.baeldung.com/tomcat-deploy-war">How to Deploy a WAR File to Tomcat</a></p>
+<p><a href="https://winterbe.com/posts/2018/08/29/migrate-maven-projects-to-java-11-jigsaw/">Migrate Maven Projects to Java 11</a></p>
+<p><a href="https://programmer.group/how-to-configure-tomcat-9.0-in-maven.html">How to configure Tomcat 9.0 in Maven</a></p>
+<p><a href="https://github.com/cameronmcnz/rock-paper-scissors">Github: cameronmcnz/rock-paper-scissors</a></p>
+<p><a href="https://cwiki.apache.org/confluence/display/TOMCAT/Password">Why are plain text passwords in the config files?</a></p>
+<p><a href="https://stackoverflow.com/questions/129160/how-to-avoid-storing-passwords-in-the-clear-for-tomcats-server-xml-resource-def">How to avoid storing passwords in the clear for tomcat's server.xml Resource definition of a DataSource?</a></p>
 
 
 
@@ -2517,7 +2661,7 @@ Así pues, crearemos un usuario llamado "<strong>admin</strong>" con password "<
       <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.top", "toc.integrate", "search.highlight", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      <script src="../../assets/javascripts/bundle.92b07e13.min.js"></script>
       
     
   </body>

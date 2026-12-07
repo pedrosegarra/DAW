@@ -8,25 +8,25 @@
       
       
       
-        <link rel="canonical" href="https://pedrosegarra.github.io/DAW/Ud6%20Servidores%20de%20aplicaciones/T07/">
+        <link rel="canonical" href="https://pedrosegarra.github.io/DAW/Ud6%20Servidores%20de%20aplicaciones/P01-EjercicioServidorWebYAplicaciones/">
       
       
-        <link rel="prev" href="../PV01-Heroku/">
+        <link rel="prev" href="../T02-GuiaServidorWebYAplicaciones/">
       
       
-        <link rel="next" href="../T08-DockerImagenesContenedoresVolumenes/">
+        <link rel="next" href="../T03-DockerImagenesContenedoresVolumenes/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.20">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.18">
     
     
       
-        <title>5. CI/CD (Continous Integration/Continous Deployment-Delivery). - Despliegue de aplicaciones web</title>
+        <title>Práctica 1: Servidor web y servidor de aplicaciones separados - Despliegue de aplicaciones web</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.e53b48f4.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.7e37652d.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
@@ -86,7 +86,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cicd-continous-integrationcontinous-deployment-delivery" class="md-skip">
+        <a href="#practica-1-servidor-web-y-servidor-de-aplicaciones-separados" class="md-skip">
           Saltar a contenido
         </a>
       
@@ -121,7 +121,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              5. CI/CD (Continous Integration/Continous Deployment-Delivery).
+              Práctica 1: Servidor web y servidor de aplicaciones separados
             
           </span>
         </div>
@@ -1704,6 +1704,29 @@
   
   
     <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Servidores de aplicaciones y despliegue
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../T01/" class="md-nav__link">
         
   
@@ -1727,12 +1750,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../T02/" class="md-nav__link">
+      <a href="../T02-GuiaServidorWebYAplicaciones/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    2. Despliegue de aplicaciones web.
+    Guía: servidor web y servidor de aplicaciones con Docker
     
   </span>
   
@@ -1747,20 +1770,158 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../T03/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Práctica 1: Servidor web y servidor de aplicaciones separados
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
-    3. Despliegue de aplicaciones Java
+    Práctica 1: Servidor web y servidor de aplicaciones separados
     
   </span>
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#la-arquitectura" class="md-nav__link">
+    <span class="md-ellipsis">
+      La arquitectura
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preparacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Preparación
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fase-1-quien-atiende-cada-peticion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fase 1 — Quién atiende cada petición
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fase-2-se-cae-el-servidor-de-aplicaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fase 2 — Se cae el servidor de aplicaciones
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fase-3-copia-de-seguridad-antes-de-actualizar" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fase 3 — Copia de seguridad antes de actualizar
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fase-4-actualizar-solo-el-servidor-de-aplicaciones" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fase 4 — Actualizar solo el servidor de aplicaciones
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fase-5-volver-atras-y-limpiar" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fase 5 — Volver atrás y limpiar
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fase 5 — Volver atrás y limpiar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#volver-a-la-version-anterior" class="md-nav__link">
+    <span class="md-ellipsis">
+      Volver a la versión anterior
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#limpieza" class="md-nav__link">
+    <span class="md-ellipsis">
+      Limpieza
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preguntas-para-entregar" class="md-nav__link">
+    <span class="md-ellipsis">
+      Preguntas para entregar
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -1773,58 +1934,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P01-TomcatInstalacion/" class="md-nav__link">
+      <a href="../T03-DockerImagenesContenedoresVolumenes/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 1: Instalación de Tomcat.
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P02-TomcatDespliegue/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Práctica 2: Despliegue de aplicaciones con Tomcat.
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P03-TomcatMaven/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Práctica 3: Despliegue en Tomcat con Maven
+    Imágenes, contenedores y volúmenes: cómo se actualiza un servicio sin perder los datos
     
   </span>
   
@@ -1847,6 +1962,121 @@
   
   
   <span class="md-ellipsis">
+    2. Despliegue de aplicaciones web.
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../T05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3. Despliegue de aplicaciones Java
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../P02-TomcatInstalacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Práctica 2: Instalación de Tomcat.
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../P03-TomcatDespliegue/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Práctica 3: Despliegue de aplicaciones con Tomcat.
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../P04-TomcatMaven/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Práctica 4: Despliegue en Tomcat con Maven
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../T06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
     4. Despliegue de aplicaciones Javascript
     
   </span>
@@ -1865,12 +2095,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P04-NodeJS-Express/" class="md-nav__link">
+      <a href="../P05-NodeJS-Express/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 4 - Despliegue de aplicaciones con Node Express
+    Práctica 5 - Despliegue de aplicaciones con Node Express
     
   </span>
   
@@ -1888,12 +2118,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P05-DockerizacionNodeJs/" class="md-nav__link">
+      <a href="../P06-DockerizacionNodeJs/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 5 - Dockerización del despliegue de una aplicación con Node.js
+    Práctica 6 - Dockerización del despliegue de una aplicación con Node.js
     
   </span>
   
@@ -1911,35 +2141,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P06-Cluster/" class="md-nav__link">
+      <a href="../P07-Cluster/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Práctica 6 - Despliegue de una aplicación "clusterizada" con Node Express
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P07-Netlify/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Práctica  7 - Despliegue de una aplicación en Netlify (Paas)
+    Práctica 7 - Despliegue de una aplicación "clusterizada" con Node Express
     
   </span>
   
@@ -2003,35 +2210,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../P10-GuiaServidorWebYAplicaciones/" class="md-nav__link">
+      <a href="../P10-Netlify/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    Guía: servidor web y servidor de aplicaciones con Docker
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../P11-EjercicioServidorWebYAplicaciones/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Ejercicio guiado: servidor web y servidor de aplicaciones separados
+    Práctica 10 - Despliegue de una aplicación en Netlify (PaaS)
     
   </span>
   
@@ -2055,163 +2239,6 @@
   
   <span class="md-ellipsis">
     Práctica Voluntaria 1 - Despliegue de una aplicación Node.js en Heroku (PaaS)
-    
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-    
-  
-  
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    5. CI/CD (Continous Integration/Continous Deployment-Delivery).
-    
-  </span>
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
-        
-  
-  
-  <span class="md-ellipsis">
-    5. CI/CD (Continous Integration/Continous Deployment-Delivery).
-    
-  </span>
-  
-
-      </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Tabla de contenidos
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#introduccion" class="md-nav__link">
-    <span class="md-ellipsis">
-      Introducción
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Introducción">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#cual-es-la-diferencia-entre-la-integracion-la-distribucion-y-la-implementacion-continuas" class="md-nav__link">
-    <span class="md-ellipsis">
-      ¿Cuál es la diferencia entre la integración, la distribución y la implementación continuas?
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#integracion-continua-continous-integration" class="md-nav__link">
-    <span class="md-ellipsis">
-      Integración continua - Continous Integration
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#distribucion-continua-continous-delivery" class="md-nav__link">
-    <span class="md-ellipsis">
-      Distribución continua - Continous Delivery
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#implementacion-continua-continous-deployment" class="md-nav__link">
-    <span class="md-ellipsis">
-      Implementación continua - Continous deployment
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#conclusion" class="md-nav__link">
-    <span class="md-ellipsis">
-      Conclusión
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#referencias" class="md-nav__link">
-    <span class="md-ellipsis">
-      Referencias
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../T08-DockerImagenesContenedoresVolumenes/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    Imágenes, contenedores y volúmenes: cómo se actualiza un servicio sin perder los datos
     
   </span>
   
@@ -2274,6 +2301,29 @@
   
   
     <li class="md-nav__item">
+      <a href="../../Ud7%20CI-CD/Ud8_0_introduccion_cicd/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    8.0 - Introducción a la CI/CD
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../Ud7%20CI-CD/Ud8_1_cicd/" class="md-nav__link">
         
   
@@ -2305,10 +2355,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
         
           
-          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
             
   
   
@@ -2321,8 +2371,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8_2">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
             <span class="md-nav__icon md-icon"></span>
             Prácticas
           </label>
@@ -2382,38 +2432,235 @@
 
 
 
-<h1 id="cicd-continous-integrationcontinous-deployment-delivery"><strong>CI/CD (Continous Integration/Continous Deployment-Delivery)</strong></h1>
-<h2 id="introduccion">Introducción</h2>
-<p>Aunque este apartado será objeto de un tema específico más adelante, no podemos dejar un tema dedicado al tema de despliegues de aplicaciones web sin mencionarlo.</p>
-<p>La CI/CD es un método para distribuir las aplicaciones a los clientes con frecuencia mediante el uso de la automatización en las etapas del desarrollo de aplicaciones. Los principales conceptos que se le atribuyen son la integración, la distribución y la implementación continuas. Se trata de una solución para los problemas que puede generar la integración del código nuevo para los equipos de desarrollo y de operaciones (también conocida como "el infierno de la integración").</p>
-<p>En concreto, el proceso de integración y distribución continuas incorpora la automatización y la supervisión permanentes en todo el ciclo de vida de las aplicaciones, desde las etapas de integración y prueba hasta las de distribución e implementación. Este conjunto de prácticas se conoce como "canales de CI/CD" y cuenta con el respaldo de los equipos de desarrollo y de operaciones que trabajan en conjunto de manera ágil, con un enfoque de DevOps o de ingeniería de confiabilidad del sitio (SRE).</p>
-<h3 id="cual-es-la-diferencia-entre-la-integracion-la-distribucion-y-la-implementacion-continuas">¿Cuál es la diferencia entre la integración, la distribución y la implementación continuas?</h3>
-<p>Estas siglas tienen diferentes significados. "CI" siempre se refiere a la integración continua, que es un proceso de automatización para los desarrolladores. El éxito de la CI implica que se diseñen, prueben y combinen los cambios nuevos en el código de una aplicación con regularidad en un repositorio compartido. Supone una solución al problema de que se desarrollen demasiadas divisiones de una aplicación al mismo tiempo, que luego podrían entrar en conflicto entre sí.</p>
-<p>La sigla "CD" se refiere a la distribución o la implementación continuas, y se trata de conceptos relacionados que suelen usarse indistintamente. Ambos se refieren a la automatización de las etapas posteriores del proceso, pero a veces se usan por separado para explicar hasta dónde llega la automatización.</p>
-<p>Por lo general, la distribución continua se refiere a que los cambios que implementa un desarrollador en una aplicación se someten a pruebas automáticas de errores y se cargan en un repositorio (como GitHub o un registro de contenedores), para que luego el equipo de operaciones pueda implementarlos en un entorno de producción en vivo. Es una solución al problema de la falta de supervisión y comunicación entre los equipos comerciales y de desarrollo, así que su propósito es garantizar que la implementación del código nuevo se lleve a cabo con el mínimo esfuerzo.</p>
-<p>La implementación continua (la otra definición de "CD") hace referencia al lanzamiento automático de los cambios que implementa el desarrollador desde el repositorio hasta la producción, para ponerlos a disposición de los clientes. Así ya no se sobrecarga a los equipos de operaciones con procesos manuales que retrasan la distribución de las aplicaciones. Con este tipo de implementación, se aprovechan los beneficios de la distribución continua y se automatiza la siguiente etapa del proceso.</p>
-<p><img alt="" src="../Ud3_4/ci-cd-flow-desktop.png" /></p>
-<p>La CI/CD puede incluir solamente la integración y la distribución continuas, o las tres prácticas vinculadas, con la implementación continua. Para complicar un poco más las cosas, a veces se utiliza el término "distribución continua" para abarcar también los procesos de la implementación continua.</p>
-<p>En realidad, no vale la pena profundizar en la semántica. Solo debe recordar que la integración y la distribución continuas son un proceso que suele percibirse como una canalización e implica incorporar un alto nivel de automatización permanente y supervisión constante al desarrollo de las aplicaciones.</p>
-<p>El significado de los términos varía en cada caso y depende de la cantidad de automatización que se haya incorporado a la canalización de integración y distribución continuas. Muchas empresas comienzan con la incorporación de la CI, y luego van automatizando la distribución y la implementación, por ejemplo, con las aplicaciones desarrolladas directamente en la nube.</p>
-<h3 id="integracion-continua-continous-integration">Integración continua - Continous Integration</h3>
-<p>El objetivo del diseño de las aplicaciones modernas es que los desarrolladores puedan trabajar de forma simultánea en distintas funciones de la misma aplicación. Sin embargo, si una empresa fusiona todo el código fuente diversificado en un solo día (conocido como el "día de la fusión"), las tareas pueden tornarse tediosas, manuales y muy lentas. Esto se debe a que si un desarrollador que trabaja de forma aislada implementa un cambio en una aplicación, existe la posibilidad de que entre en conflicto con las modificaciones que otros desarrolladores implementaron al mismo tiempo. El problema puede agravarse aún más si cada desarrollador personaliza su propio entorno de desarrollo integrado (IDE) local, en lugar de que todo el equipo adopte un IDE común, idealmente basado en la nube.</p>
-<p><img alt="" src="../Ud3_4/ci.png" style="width:400px" /></p>
-<p>La integración continua (CI) permite que los desarrolladores incorporen los cambios del código a un repositorio compartido con mayor frecuencia, o incluso a diario. Una vez que se incorporan las modificaciones del desarrollador, se validan con la compilación automática de la aplicación y la ejecución de distintas pruebas automatizadas (generalmente, de unidad e integración), para garantizar que los cambios no hayan introducido una falla. Esto significa que se debe probar todo, desde las clases y el funcionamiento hasta los distintos módulos que conforman toda la aplicación. Si una prueba automática detecta un conflicto entre el código nuevo y el actual, la CI facilita la resolución de esos errores con rapidez.</p>
-<h3 id="distribucion-continua-continous-delivery">Distribución continua - Continous Delivery</h3>
-<p>Después de la automatización de las compilaciones y las pruebas de unidad e integración de la CI, la distribución continua automatiza el traslado del código validado hacia un repositorio. Por eso, para que la distribución continua sea eficaz, es importante que la CI ya esté incorporada al proceso de desarrollo. El objetivo de la distribución continua es tener una base de código que pueda implementarse en el entorno de producción en cualquier momento.</p>
-<p><img alt="" src="../Ud3_4/cd.png" style="width:400px" /></p>
-<p>Cada etapa (desde la incorporación de los cambios al código hasta la distribución de las compilaciones listas para la producción) implica la automatización de las pruebas y del lanzamiento del código. Al final de este proceso, el equipo de operaciones puede implementar una aplicación para la producción de forma rápida y sencilla.</p>
-<h3 id="implementacion-continua-continous-deployment">Implementación continua - Continous deployment</h3>
-<p>La última etapa del canal consolidado de CI/CD es la implementación continua, que automatiza el lanzamiento de una aplicación a la producción, ya que es una extensión de la distribución continua, la cual automatiza el traslado de una compilación lista para la producción a un repositorio del código. Debido a que no hay ninguna entrada manual en la etapa anterior a la producción, la implementación continua depende en gran medida del correcto diseño de la automatización de las pruebas.</p>
-<p><img alt="" src="../Ud3_4/cd2.png" style="width:500px" /></p>
-<p>En la práctica, los cambios que implementan los desarrolladores en la aplicación en la nube podrían ponerse en marcha unos cuantos minutos después de su creación (siempre que hayan pasado las pruebas automatizadas). Esto facilita mucho más la recepción e incorporación permanente de los comentarios de los usuarios. En conjunto, todas estas prácticas de CI/CD permiten que se implementen las aplicaciones con menos riesgos, ya que es más fácil incorporar los cambios en las aplicaciones poco a poco, en lugar de hacerlo todo de una sola vez. Sin embargo, también deben realizarse muchas inversiones iniciales, ya que se deben diseñar las pruebas automatizadas para que se adapten a las distintas etapas de prueba y lanzamiento en el canal de la CI/CD.</p>
-<h2 id="conclusion">Conclusión</h2>
-<p>Se ha explicado en este tema cuáles son las características, usos y diferencias entre los servidores web y los servidores de aplicaciones.</p>
-<p>También hemos explicado detalladamente en qué consiste un proceso de despliegue clásico de una aplicación web, cuáles son sus fases y características. Para reforzar este proceso, hemos listado una serie de buenas prácticas a la hora de llevarlo a cabo.</p>
-<p>Por último, hemos presentado las nuevas tendencias en el mundo del despliegue, como son las técnicas de CI/CD, que abordaremos de forma más profunda en el Tema 7.</p>
-<h2 id="referencias">Referencias</h2>
-<p><a href="https://www.redhat.com/es/topics/devops/what-is-ci-cd">¿Qué son la integración y la distribución continuas (CI/CD)?</a></p>
+<h1 id="practica-1-servidor-web-y-servidor-de-aplicaciones-separados">Práctica 1: Servidor web y servidor de aplicaciones separados</h1>
+<p>Vas a montar con Docker Compose una aplicación PHP repartida en dos contenedores: <strong>Nginx</strong> como servidor web y <strong>PHP-FPM</strong> como servidor de aplicaciones. Verás qué peticiones atiende cada uno y actualizarás solo el servidor de aplicaciones, como si hubiera salido un aviso de seguridad de PHP, sin tocar el servidor web ni perder los datos.</p>
+<p>Al terminar sabrás:</p>
+<ul>
+<li>Qué hace el servidor web y qué hace el servidor de aplicaciones, y cómo se comunican (FastCGI).</li>
+<li>Qué pasa cuando el servidor de aplicaciones se cae y el servidor web sigue en marcha.</li>
+<li>Cómo se actualiza solo una capa: copia, <code>pull</code>, <code>up -d</code>, comprobación y limpieza.</li>
+<li>Cómo volver a la versión anterior si algo falla.</li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Requisitos</p>
+<p>Docker con el plugin Compose (<code>docker compose version</code> debe responder), <code>curl</code>, el puerto 8080 libre y conexión a internet para descargar las imágenes. Tiempo estimado: 1 h 30 min.</p>
+</div>
+<h2 id="la-arquitectura">La arquitectura</h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Navegador ──HTTP──▶ web (Nginx) ──FastCGI :9000──▶ app (PHP-FPM) ──▶ libro.db (volumen)
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>                       │
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>                       └── estatico.html lo sirve Nginx directamente
+</code></pre></div>
+<ul>
+<li><strong>web</strong>: recibe todas las peticiones. Los ficheros estáticos los sirve él; las peticiones a <code>.php</code> las pasa al servidor de aplicaciones.</li>
+<li><strong>app</strong>: ejecuta el código PHP. No publica ningún puerto al exterior: solo le habla Nginx por la red interna de Compose.</li>
+<li><strong>datos</strong>: volumen donde la aplicación guarda la base de datos SQLite.</li>
+</ul>
+<h2 id="preparacion">Preparación</h2>
+<p>Crea esta estructura:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>ej-appserver/
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>├── compose.yaml
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>├── nginx.conf
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>└── app/
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    ├── index.php
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    └── estatico.html
+</code></pre></div>
+<p><strong>app/index.php</strong>: un libro de visitas que guarda mensajes en SQLite y muestra qué software atiende la petición.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="cp">&lt;?php</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nv">$db</span> <span class="o">=</span> <span class="k">new</span> <span class="nx">PDO</span><span class="p">(</span><span class="s1">&#39;sqlite:/var/www/datos/libro.db&#39;</span><span class="p">);</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="nv">$db</span><span class="o">-&gt;</span><span class="na">exec</span><span class="p">(</span><span class="s1">&#39;CREATE TABLE IF NOT EXISTS mensajes (id INTEGER PRIMARY KEY, texto TEXT, fecha TEXT)&#39;</span><span class="p">);</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="k">if</span> <span class="p">(</span><span class="o">!</span><span class="k">empty</span><span class="p">(</span><span class="nv">$_POST</span><span class="p">[</span><span class="s1">&#39;texto&#39;</span><span class="p">]))</span> <span class="p">{</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>    <span class="nv">$st</span> <span class="o">=</span> <span class="nv">$db</span><span class="o">-&gt;</span><span class="na">prepare</span><span class="p">(</span><span class="s2">&quot;INSERT INTO mensajes (texto, fecha) VALUES (?, datetime(&#39;now&#39;))&quot;</span><span class="p">);</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>    <span class="nv">$st</span><span class="o">-&gt;</span><span class="na">execute</span><span class="p">([</span><span class="nv">$_POST</span><span class="p">[</span><span class="s1">&#39;texto&#39;</span><span class="p">]]);</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="nb">header</span><span class="p">(</span><span class="s1">&#39;Location: /&#39;</span><span class="p">);</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>    <span class="k">exit</span><span class="p">;</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="p">}</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>
+<a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="nv">$filas</span> <span class="o">=</span> <span class="nv">$db</span><span class="o">-&gt;</span><span class="na">query</span><span class="p">(</span><span class="s1">&#39;SELECT texto, fecha FROM mensajes ORDER BY id DESC&#39;</span><span class="p">)</span><span class="o">-&gt;</span><span class="na">fetchAll</span><span class="p">();</span>
+<a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a><span class="cp">?&gt;</span>
+<a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="x">&lt;h1&gt;Libro de visitas&lt;/h1&gt;</span>
+<a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="x">&lt;p&gt;Servidor web: </span><span class="cp">&lt;?</span><span class="o">=</span> <span class="nv">$_SERVER</span><span class="p">[</span><span class="s1">&#39;SERVER_SOFTWARE&#39;</span><span class="p">]</span> <span class="cp">?&gt;</span><span class="x">&lt;/p&gt;</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="x">&lt;p&gt;Servidor de aplicaciones: PHP </span><span class="cp">&lt;?</span><span class="o">=</span> <span class="k">PHP_VERSION</span> <span class="cp">?&gt;</span><span class="x"> · contenedor </span><span class="cp">&lt;?</span><span class="o">=</span> <span class="nb">gethostname</span><span class="p">()</span> <span class="cp">?&gt;</span><span class="x">&lt;/p&gt;</span>
+<a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="x">&lt;form method=&quot;post&quot;&gt;</span>
+<a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="x">  &lt;input name=&quot;texto&quot; placeholder=&quot;Escribe un mensaje&quot;&gt;</span>
+<a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="x">  &lt;button&gt;Enviar&lt;/button&gt;</span>
+<a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="x">&lt;/form&gt;</span>
+<a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="x">&lt;ul&gt;</span>
+<a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="cp">&lt;?php</span> <span class="k">foreach</span> <span class="p">(</span><span class="nv">$filas</span> <span class="k">as</span> <span class="nv">$f</span><span class="p">)</span><span class="o">:</span> <span class="cp">?&gt;</span>
+<a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a><span class="x">  &lt;li&gt;</span><span class="cp">&lt;?</span><span class="o">=</span> <span class="nb">htmlspecialchars</span><span class="p">(</span><span class="nv">$f</span><span class="p">[</span><span class="s1">&#39;texto&#39;</span><span class="p">])</span> <span class="cp">?&gt;</span><span class="x"> (</span><span class="cp">&lt;?</span><span class="o">=</span> <span class="nv">$f</span><span class="p">[</span><span class="s1">&#39;fecha&#39;</span><span class="p">]</span> <span class="cp">?&gt;</span><span class="x">)&lt;/li&gt;</span>
+<a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a><span class="cp">&lt;?php</span> <span class="k">endforeach</span><span class="p">;</span> <span class="cp">?&gt;</span>
+<a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a><span class="x">&lt;/ul&gt;</span>
+</code></pre></div>
+<p><strong>app/estatico.html</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Página estática<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>Esta página la sirve Nginx sin pasar por PHP.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
+</code></pre></div>
+<p><strong>nginx.conf</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="k">server</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">    </span><span class="kn">listen</span><span class="w"> </span><span class="mi">80</span><span class="p">;</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">    </span><span class="kn">root</span><span class="w"> </span><span class="s">/var/www/html</span><span class="p">;</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="w">    </span><span class="kn">index</span><span class="w"> </span><span class="s">index.php</span><span class="w"> </span><span class="s">index.html</span><span class="p">;</span>
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="w">    </span><span class="kn">resolver</span><span class="w"> </span><span class="mi">127</span><span class="s">.0.0.11</span><span class="w"> </span><span class="s">valid=5s</span><span class="p">;</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="w">    </span><span class="kn">set</span><span class="w"> </span><span class="nv">$php_app</span><span class="w"> </span><span class="n">app</span><span class="p">:</span><span class="mi">9000</span><span class="p">;</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="w">    </span><span class="kn">location</span><span class="w"> </span><span class="p">~</span><span class="w"> </span><span class="sr">\.php$</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="w">        </span><span class="kn">fastcgi_pass</span><span class="w"> </span><span class="nv">$php_app</span><span class="p">;</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">        </span><span class="kn">include</span><span class="w"> </span><span class="s">fastcgi_params</span><span class="p">;</span>
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="w">        </span><span class="kn">fastcgi_param</span><span class="w"> </span><span class="s">SCRIPT_FILENAME</span><span class="w"> </span><span class="nv">$document_root$fastcgi_script_name</span><span class="p">;</span>
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a><span class="p">}</span>
+</code></pre></div>
+<p><code>fastcgi_pass</code> envía las peticiones PHP al servicio <code>app</code> por el puerto 9000, donde escucha PHP-FPM. El nombre <code>app</code> lo resuelve el DNS interno de Docker, que está en <code>127.0.0.11</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">¿Por qué <code>resolver</code> y una variable?</p>
+<p>Si pusieras <code>fastcgi_pass app:9000;</code> directamente, Nginx buscaría la IP de <code>app</code> una sola vez, al arrancar, y la guardaría para siempre. Cuando el contenedor de PHP se recrea (en la fase 4), Docker le da otra IP y Nginx seguiría enviando las peticiones a la antigua: <code>502 Bad Gateway</code> hasta reiniciar Nginx. Con <code>resolver</code> y la variable <code>$php_app</code>, Nginx vuelve a preguntar la IP cada 5 segundos.</p>
+</div>
+<p><strong>compose.yaml</strong></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nt">services</span><span class="p">:</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">web</span><span class="p">:</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nginx:1.27-alpine</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="nt">ports</span><span class="p">:</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">&quot;8080:80&quot;</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="nt">volumes</span><span class="p">:</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">./nginx.conf:/etc/nginx/conf.d/default.conf:ro</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">./app:/var/www/html:ro</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="w">    </span><span class="nt">depends_on</span><span class="p">:</span>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">app</span>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="w">  </span><span class="nt">app</span><span class="p">:</span>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a><span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">php:8.3.10-fpm</span>
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a><span class="w">    </span><span class="nt">volumes</span><span class="p">:</span>
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">./app:/var/www/html:ro</span>
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">datos:/var/www/datos</span>
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a><span class="w">    </span><span class="nt">command</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sh -c &quot;mkdir -p /var/www/datos &amp;&amp; chown www-data:www-data /var/www/datos &amp;&amp; exec php-fpm&quot;</span>
+<a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a>
+<a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a><span class="nt">volumes</span><span class="p">:</span>
+<a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a><span class="w">  </span><span class="nt">datos</span><span class="p">:</span>
+</code></pre></div>
+<p>Fíjate en tres cosas:</p>
+<ul>
+<li>Los dos servicios montan el código en la <strong>misma ruta</strong> (<code>/var/www/html</code>). Nginx necesita ver los estáticos y PHP-FPM necesita ver los <code>.php</code>. Si las rutas no coinciden, PHP-FPM responde <em>File not found</em>.</li>
+<li>Solo <code>web</code> publica un puerto. El servidor de aplicaciones queda escondido detrás del servidor web.</li>
+<li>PHP empieza en la versión 8.3.10, una versión antigua que tiene vulnerabilidades publicadas.</li>
+</ul>
+<h2 id="fase-1-quien-atiende-cada-peticion">Fase 1 — Quién atiende cada petición</h2>
+<ol>
+<li>
+<p>Desde la carpeta <code>ej-appserver</code>, arranca los servicios:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>docker<span class="w"> </span>compose<span class="w"> </span>ps
+</code></pre></div>
+</li>
+<li>
+<p>Abre <code>http://localhost:8080</code> y escribe dos o tres mensajes. Anota lo que pone en «Servidor web» y «Servidor de aplicaciones».</p>
+</li>
+<li>
+<p>Compara las cabeceras de una página estática y de una dinámica:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>curl<span class="w"> </span>-I<span class="w"> </span>http://localhost:8080/estatico.html
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>curl<span class="w"> </span>-I<span class="w"> </span>http://localhost:8080/index.php
+</code></pre></div>
+</li>
+<li>
+<p>Recarga cada página una vez en el navegador y mira los registros de cada servicio:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>logs<span class="w"> </span>--tail<span class="w"> </span><span class="m">10</span><span class="w"> </span>web
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>docker<span class="w"> </span>compose<span class="w"> </span>logs<span class="w"> </span>--tail<span class="w"> </span><span class="m">10</span><span class="w"> </span>app
+</code></pre></div>
+</li>
+</ol>
+<div class="admonition success">
+<p class="admonition-title">Lo que debes ver</p>
+<p>Las dos respuestas llevan <code>Server: nginx</code>, porque Nginx es quien habla siempre con el cliente. Solo la de <code>index.php</code> lleva <code>X-Powered-By: PHP/8.3.10</code>: esa petición ha pasado por el servidor de aplicaciones. En los registros, <code>web</code> muestra las dos peticiones y <code>app</code> solo las de <code>index.php</code>.</p>
+</div>
+<h2 id="fase-2-se-cae-el-servidor-de-aplicaciones">Fase 2 — Se cae el servidor de aplicaciones</h2>
+<ol>
+<li>
+<p>Para solo el servidor de aplicaciones:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>stop<span class="w"> </span>app
+</code></pre></div>
+</li>
+<li>
+<p>Prueba otra vez las dos páginas:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>curl<span class="w"> </span>-I<span class="w"> </span>http://localhost:8080/estatico.html
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>curl<span class="w"> </span>-I<span class="w"> </span>http://localhost:8080/index.php
+</code></pre></div>
+</li>
+<li>
+<p>Vuelve a arrancarlo con <code>docker compose start app</code> y recarga <code>http://localhost:8080</code>.</p>
+</li>
+</ol>
+<div class="admonition warning">
+<p class="admonition-title">Lo que debes ver</p>
+<p>Con <code>app</code> parado, la página estática sigue funcionando y la dinámica devuelve <code>502 Bad Gateway</code>: Nginx está vivo, pero no tiene a quién pasar la petición. Al arrancar <code>app</code> de nuevo, los mensajes siguen ahí porque están en el volumen <code>datos</code>. Si justo después de arrancarlo ves otro 502, espera unos segundos: Nginx tarda hasta 5 s en volver a preguntar la IP.</p>
+</div>
+<h2 id="fase-3-copia-de-seguridad-antes-de-actualizar">Fase 3 — Copia de seguridad antes de actualizar</h2>
+<p>Antes de tocar la versión se hace siempre una copia del volumen. Compose le pone delante el nombre del proyecto, así que se llama <code>ej-appserver_datos</code> (compruébalo con <code>docker volume ls</code>).</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span>-v<span class="w"> </span>ej-appserver_datos:/datos:ro<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">  </span>-v<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$PWD</span><span class="s2">&quot;</span>:/backup<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">  </span>alpine<span class="w"> </span>tar<span class="w"> </span>czf<span class="w"> </span>/backup/datos-antes.tar.gz<span class="w"> </span>-C<span class="w"> </span>/datos<span class="w"> </span>.
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a>tar<span class="w"> </span>tzf<span class="w"> </span>datos-antes.tar.gz
+</code></pre></div>
+<p>Debe aparecer <code>./libro.db</code>.</p>
+<h2 id="fase-4-actualizar-solo-el-servidor-de-aplicaciones">Fase 4 — Actualizar solo el servidor de aplicaciones</h2>
+<p>Supongamos que acaba de publicarse un aviso de seguridad que afecta a PHP 8.3.10. El fallo está en el servidor de aplicaciones: Nginx no hay que tocarlo.</p>
+<ol>
+<li>
+<p>Anota cuándo se creó cada contenedor y la imagen exacta de PHP que usas ahora:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>ps<span class="w"> </span>--format<span class="w"> </span><span class="s1">&#39;table {{.Service}}\t{{.Image}}\t{{.CreatedAt}}&#39;</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>docker<span class="w"> </span>image<span class="w"> </span>inspect<span class="w"> </span>--format<span class="w"> </span><span class="s1">&#39;{{index .RepoDigests 0}}&#39;</span><span class="w"> </span>php:8.3.10-fpm
+</code></pre></div>
+</li>
+<li>
+<p>En <code>compose.yaml</code> cambia solo la imagen del servicio <code>app</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="w">  </span><span class="nt">app</span><span class="p">:</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="w">    </span><span class="nt">image</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">php:8.3-fpm</span>
+</code></pre></div>
+<p>Esta etiqueta sigue la rama 8.3: cada vez que salga un parche, apuntará a la versión nueva.</p>
+</li>
+<li>
+<p>Descarga la imagen nueva y recrea lo que haya cambiado:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>pull<span class="w"> </span>app
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
+</code></pre></div>
+</li>
+<li>
+<p>Comprueba el resultado:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>ps<span class="w"> </span>--format<span class="w"> </span><span class="s1">&#39;table {{.Service}}\t{{.Image}}\t{{.CreatedAt}}&#39;</span>
+<a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a>curl<span class="w"> </span>-I<span class="w"> </span>http://localhost:8080/index.php
+</code></pre></div>
+<p>Recarga <code>http://localhost:8080</code>.</p>
+</li>
+</ol>
+<div class="admonition success">
+<p class="admonition-title">Lo que debes ver</p>
+<p>Solo se ha recreado <code>app</code>: su fecha de creación es nueva y la de <code>web</code> es la misma de antes. La cabecera <code>X-Powered-By</code> y la página muestran la última versión de PHP 8.3, el identificador del contenedor de aplicaciones ha cambiado y los mensajes siguen ahí. El servidor web no se ha enterado del cambio.</p>
+</div>
+<h2 id="fase-5-volver-atras-y-limpiar">Fase 5 — Volver atrás y limpiar</h2>
+<h3 id="volver-a-la-version-anterior">Volver a la versión anterior</h3>
+<p>Imagina que la versión nueva de PHP rompe algo en tu aplicación.</p>
+<ol>
+<li>En <code>compose.yaml</code> vuelve a poner <code>image: php:8.3.10-fpm</code> en el servicio <code>app</code>. Para fijar los bytes exactos, también puedes usar el digest que anotaste: <code>image: php@sha256:…</code>.</li>
+<li>Ejecuta <code>docker compose up -d</code> y recarga la página: vuelves a PHP 8.3.10 con los mismos mensajes.</li>
+<li>Deja otra vez <code>image: php:8.3-fpm</code> y ejecuta <code>docker compose up -d</code>.</li>
+</ol>
+<h3 id="limpieza">Limpieza</h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>down
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>docker<span class="w"> </span>image<span class="w"> </span>rm<span class="w"> </span>php:8.3.10-fpm
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>docker<span class="w"> </span>image<span class="w"> </span>prune
+</code></pre></div>
+<p><code>docker compose down</code> no borra el volumen <code>datos</code>; <code>docker compose down -v</code> sí lo borraría. <code>docker image prune</code> solo borra imágenes sin etiqueta, así que una etiqueta fija como <code>8.3.10-fpm</code> hay que borrarla a mano.</p>
+<h2 id="preguntas-para-entregar">Preguntas para entregar</h2>
+<p>Responde con tus palabras y añade las capturas de pantalla indicadas.</p>
+<ol>
+<li>En la fase 1, ¿qué cabeceras cambian entre <code>estatico.html</code> e <code>index.php</code>? ¿Qué te dicen sobre quién ha atendido cada petición? Adjunta la salida de los dos <code>curl -I</code>.</li>
+<li>¿Por qué el servicio <code>app</code> no publica ningún puerto? ¿Cómo le llegan entonces las peticiones?</li>
+<li>En la fase 2, ¿qué código de estado devuelve <code>index.php</code> con <code>app</code> parado? ¿Por qué la página estática sigue funcionando?</li>
+<li>¿Qué pasaría si <code>web</code> montara el código en <code>/usr/share/nginx/html</code> en vez de en <code>/var/www/html</code>? Pruébalo y explica el error.</li>
+<li>En la fase 4, ¿qué contenedores se recrearon? Adjunta la salida de <code>docker compose ps</code> antes y después.</li>
+<li>¿Qué ventaja tiene, a la hora de aplicar un parche de seguridad, tener el servidor web y el de aplicaciones en contenedores distintos?</li>
+<li>Busca el nombre del servidor de aplicaciones equivalente a PHP-FPM para Java, para Python y para Node.js.</li>
+</ol>
 
 
 
@@ -2476,7 +2723,7 @@
       <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.top", "toc.integrate", "search.highlight", "content.code.annotate", "content.code.copy"], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      <script src="../../assets/javascripts/bundle.92b07e13.min.js"></script>
       
     
   </body>
