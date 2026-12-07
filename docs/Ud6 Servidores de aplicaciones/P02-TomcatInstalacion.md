@@ -1,8 +1,8 @@
 ---
-title: 'Práctica 1: Instalación de Tomcat.'
+title: 'Práctica 2: Instalación de Tomcat.'
 ---
 
-# Práctica 1: Instalación de Tomcat
+# Práctica 2: Instalación de Tomcat
 
 ## Introducción
 

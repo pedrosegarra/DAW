@@ -2,7 +2,7 @@
 title: 'Práctica 9 - Aplicación Python con Flask en Docker'
 ---
 
-# Crear imágenes propias
+# Práctica 9: Aplicación Python con Flask en Docker
 
 Ya hemos visto como usar imágenes de terceros para crear aplicaciones y servicios. Y en el capítulo 4 vimos cómo crear imágenes propias usando `docker build` y el fichero `Dockerfile`. Pero, ¿y si queremos hacer una imagen de nuestra aplicación para distribuirla?
 

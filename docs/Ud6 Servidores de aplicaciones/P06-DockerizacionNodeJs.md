@@ -1,12 +1,12 @@
 ---
-title: 'Práctica 5 - Dockerización del despliegue de una aplicación con Node.js'
+title: 'Práctica 6 - Dockerización del despliegue de una aplicación con Node.js'
 ---
 
-# Práctica 5 - Dockerización del despliegue de una aplicación Node.js
+# Práctica 6 - Dockerización del despliegue de una aplicación Node.js
 
 ## Introducción
 
-En este caso vamos a Dockerizar la aplicación que ya desplegamos en la [Práctica 4 - Despliegue de aplicaciones con Node Express](P04-NodeJS-Express.md).
+En este caso vamos a Dockerizar la aplicación que ya desplegamos en la [Práctica 5 - Despliegue de aplicaciones con Node Express](P05-NodeJS-Express.md).
 
 ### ¿Por qué *dockerizar*?
 
@@ -114,7 +114,7 @@ Muy probablemente en algún momento de la creación de la imagen recibas un mens
     Removing intermediate container 8f00b40eaca1
     ---> b81619303488
 
-Ya nos sucedió en la **Práctica 4 - Despliegue de aplicaciones con Node Express**, ¿recuerdas? Aunque has podido hacer funcionar la imagen pese a esta advertencia, lo cierto es que sería mejor que npm funcionara con la última versión disponible. 
+Ya nos sucedió en la [Práctica 5 - Despliegue de aplicaciones con Node Express](P05-NodeJS-Express.md), ¿recuerdas? Aunque has podido hacer funcionar la imagen pese a esta advertencia, lo cierto es que sería mejor que npm funcionara con la última versión disponible. 
 
 Borra el contenedor creado y la imagen que habías creado. Modifica el Docker file para que la imagen se cree actualizando npm, no a la versión 10.2.4 sino a la última disponible en el momento de crear la imagen. Busca en Internet o consula a ChatGPT para obtener el comando adecuado. ¿Qué comando incluyes en el Dockerfile y en qué posición?
 

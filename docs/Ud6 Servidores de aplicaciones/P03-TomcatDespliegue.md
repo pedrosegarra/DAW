@@ -1,8 +1,8 @@
 ---
-title: 'Práctica 2: Despliegue de aplicaciones con Tomcat.'
+title: 'Práctica 3: Despliegue de aplicaciones con Tomcat.'
 ---
 
-# Práctica 2: Despliegue de aplicaciones con Tomcat.
+# Práctica 3: Despliegue de aplicaciones con Tomcat.
 
 ## Despliegue manual mediante Gestor de Aplicaciones Web de Tomcat
 

@@ -1,9 +1,18 @@
 nav:
     - T01.md
-    - T02.md
-    - T03.md
-    - P01-TomcatInstalacion.md
-    - P02-TomcatDespliegue.md
-    - P03-TomcatMaven.md
+    - T02-GuiaServidorWebYAplicaciones.md
+    - P01-EjercicioServidorWebYAplicaciones.md
+    - T03-DockerImagenesContenedoresVolumenes.md
     - T04.md
-    - ...
+    - T05.md
+    - P02-TomcatInstalacion.md
+    - P03-TomcatDespliegue.md
+    - P04-TomcatMaven.md
+    - T06.md
+    - P05-NodeJS-Express.md
+    - P06-DockerizacionNodeJs.md
+    - P07-Cluster.md
+    - P08-Flask.md
+    - P09-FlaskEnDocker.md
+    - P10-Netlify.md
+    - PV01-Heroku.md

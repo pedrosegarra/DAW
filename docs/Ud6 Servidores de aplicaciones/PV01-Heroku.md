@@ -51,7 +51,7 @@ La desventaja la vimos al principio, , desde el punto de vista educativo, es que
 
 ## Creación de nuestra aplicación para Heroku
 
-Vamos a realizar la práctica utilizando la máquina virtual que creamos en la práctica P3.4 que llamamos "DebianNodejs". También podríamos usar usar la creada en la P3.5 "DebianNodejsCluster" pero nos generará un mayor coste en AWS Academy.
+Vamos a realizar la práctica utilizando la máquina virtual que creamos en la [Práctica 5](P05-NodeJS-Express.md), la que llamamos "DebianNodejs". También podríamos usar la creada en la [Práctica 7](P07-Cluster.md), "DebianNodejsCluster" pero nos generará un mayor coste en AWS Academy.
 
 Tras loguearnos por SSH en nuestro Debian, nos crearemos un directorio para albergar la aplicación con el nombre "practicaheroku". En ese directorio, crearemos los 3 archivos (dos `.html` y un `.js`)que conformarán nuestra sencilla aplicación de ejemplo:
 

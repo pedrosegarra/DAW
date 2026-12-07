@@ -1,8 +1,8 @@
 ---
-title: 'Práctica 6 - Despliegue de una aplicación "clusterizada" con Node Express'
+title: 'Práctica 7 - Despliegue de una aplicación "clusterizada" con Node Express'
 ---
 
-# Práctica 6: Despliegue de una aplicación "clusterizada" con Node Express
+# Práctica 7: Despliegue de una aplicación "clusterizada" con Node Express
 
 ## Introducción
 

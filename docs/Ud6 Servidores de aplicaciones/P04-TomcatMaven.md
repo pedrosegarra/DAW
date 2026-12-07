@@ -1,8 +1,8 @@
 ---
-title: 'Práctica 3: Despliegue en Tomcat con Maven'
+title: 'Práctica 4: Despliegue en Tomcat con Maven'
 ---
 
-# Práctica 3: Despliegue en Tomcat con Maven
+# Práctica 4: Despliegue en Tomcat con Maven
 
 Apache Maven es una herramienta de gestión de proyectos ampliamente utilizada en el desarrollo de software. Proporciona una forma eficiente de administrar la construcción, el ciclo de vida y las dependencias de proyectos Java y otros lenguajes de programación. Con Maven, los desarrolladores pueden automatizar la compilación, la prueba y la distribución de sus proyectos, lo que simplifica el proceso de desarrollo y garantiza la consistencia en la gestión de proyectos a lo largo del tiempo. Además, Maven facilita la colaboración en proyectos de código abierto al proporcionar una forma estándar de compartir y gestionar bibliotecas y dependencias.
 

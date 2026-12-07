@@ -1,4 +1,8 @@
-# Ejercicio guiado: servidor web y servidor de aplicaciones separados
+---
+title: 'Práctica 1: Servidor web y servidor de aplicaciones separados'
+---
+
+# Práctica 1: Servidor web y servidor de aplicaciones separados
 
 Vas a montar con Docker Compose una aplicación PHP repartida en dos contenedores: **Nginx** como servidor web y **PHP-FPM** como servidor de aplicaciones. Verás qué peticiones atiende cada uno y actualizarás solo el servidor de aplicaciones, como si hubiera salido un aviso de seguridad de PHP, sin tocar el servidor web ni perder los datos.
 
