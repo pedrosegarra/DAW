@@ -4,7 +4,7 @@ title: 'Práctica 9 - Aplicación Python con Flask en Docker'
 
 # Práctica 9: Aplicación Python con Flask en Docker
 
-Ya hemos visto como usar imágenes de terceros para crear aplicaciones y servicios. Y en el capítulo 4 vimos cómo crear imágenes propias usando `docker build` y el fichero `Dockerfile`. Pero, ¿y si queremos hacer una imagen de nuestra aplicación para distribuirla?
+Ya hemos visto como usar imágenes de terceros para crear aplicaciones y servicios. Y en la unidad de contenedores (Ud2) vimos cómo crear imágenes propias usando `docker build` y el fichero `Dockerfile`. Pero, ¿y si queremos hacer una imagen de nuestra aplicación para distribuirla?
 
 Vamos primero a recordar brevemente el proceso de creación de una imagen propia sobre la que desarrollaremos nuestra aplicación. Aunque podríamos hacerla partiendo de cero, es un esfuerzo que no tiene sentido. Existe ya imágenes base para crear las nuestras y es mucho más fácil crear una imagen basándose en otra que hacerlo todo nosotros.
 
@@ -228,7 +228,7 @@ volumes:
     datos:
 ```
 
-La principal diferencia con respecto al capítulo anterior, es que en un servicio podemos indicar una imagen (parámetro `imagen`) o un _build context_ (parámetro `build`). 
+La novedad respecto a la [guía](T02-GuiaServidorWebYAplicaciones.md) es que en un servicio podemos indicar una imagen ya hecha (parámetro `image`) o un _build context_ para construirla (parámetro `build`). 
 
 Esta es una manera de integrar las dos herramientas que nos proporciona _Docker_: la creación de imágenes y la composición de aplicaciones con servicios.
 
@@ -350,7 +350,7 @@ Si además quieres borrar el contador, añade `-v` para eliminar también el vol
 
 ## Compartir imágenes
 
-Si tenemos una imagen que queramos compartir, necesitamos usar un registro. Existe incluso una imagen que nos permite crear uno propio, pero vamos a usar el repositorio público de _Docker_. Esto ya lo aprendimos en el capítulo 7.4 Imágenes, pero vamos a recordarlo.
+Si tenemos una imagen que queramos compartir, necesitamos usar un registro. Existe incluso una imagen que nos permite crear uno propio, pero vamos a usar el repositorio público de _Docker_. Esto ya lo viste en la unidad de contenedores (Ud2), pero vamos a recordarlo.
 
 Los pasos son:
 
