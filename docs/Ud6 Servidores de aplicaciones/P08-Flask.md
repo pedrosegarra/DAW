@@ -211,8 +211,12 @@ Vamos a ello.
     Accede ahora con el navegador de la misma forma que en el paso anterior.
 
 
-16. Todavía dentro de nuestro entorno virtual, debemos tomar nota de cual es el path o ruta desde la que se ejecuta `gunicorn` para poder configurar más adelante un servicio del sistema. Podemos averigurarlo así:
-    
+16. Todavía dentro de nuestro entorno virtual, debemos tomar nota de cuál es el path o ruta desde la que se ejecuta `gunicorn` para poder configurar más adelante un servicio del sistema. Podemos averiguarlo así:
+
+    ```bash
+    which gunicorn
+    ```
+
     ![](P3_7/path-gunicorn.png)
 
     !!!tip
